@@ -26,6 +26,25 @@ both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_t
 - **Hostile mob cap x0.8 (Nov 14).** `monsterCapScale` scales the natural monster cap (vanilla 70, now 56): fewer spawn
   attempts and fewer mobs to tick. Animals and other categories are unchanged.
 
+- **The Obsessed lives in the Hollow (1.3.1, Nov 22).** The mod has no dimension setting: its stalking loop sits behind
+  a comparison with `Level.OVERWORLD`. `ObsessedHollowMixin` makes that constant read as `strata:hollow` in
+  `PlayerTickProcedure`, `PlaceBlockProcedure` and `IdkStalkerNaturalEntitySpawningConditionProcedure`, so it stalks
+  there and does nothing in the Overworld (`PlayerTick2Procedure`, its trip home out of the lair, is left alone).
+  `ObsessedSleepMixin` and `ObsessedBreakMixin` hold the bedside and broken-block scares, which had no dimension check,
+  to the Hollow (and the lair). `ObsessedAbductMixin` makes an abduction's "put the player at their respawn point"
+  ending read the place they were picked up instead (`ObsessedRules.onMount` remembers it; outside the Overworld that
+  ending used the world spawn's coordinates in the current dimension), lifted to the first clear spot if the stalker
+  built there. The mod's lair dimension is behind its own test switch (`/obsessed wip lair`, off); if it is ever on,
+  `ObsessedRules.onTravel` / `onPlayerTick` send a player who leaves the lair back to where they were taken from, after
+  the mod's own trip to the Overworld has finished. Tested on a test server: stalkers and spider forms appear in the
+  Hollow only; 2,000 block breaks and 12 sleeps by a targeted player in the Overworld did nothing; the lair return
+  works with the switch on. The respawn-point ending was checked in the exported class (all 72 lookups go through the
+  hooks), not seen in play. Re-check all four mixins after an update of The Obsessed: they fail loudly at start-up.
+- **Eyes in the Darkness spawns on a dedicated server (1.3.1, Nov 22).** The mod attaches its spawner in a level-load
+  handler subscribed with `Dist.CLIENT`, so on a dedicated server it is never attached and no eyes appear on their own.
+  `EyesCompat` calls that handler on a dedicated server (single player already works). Where they spawn is the mod's own
+  `DimensionRules` in `config/eyesinthedarkness-server.toml`. Drop this once the mod fixes the subscription.
+
 Each mod-specific mixin only applies when that mod is installed (`mixin/Plugin.java`).
 
 ## Building

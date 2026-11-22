@@ -47,6 +47,10 @@ Also in the Hollow: Creakings (Pale Garden copy). Every horror mod in the pack k
 
 **Safety net:** an In Control! rule denies every horror mod's mobs outside `strata:hollow`, so a mod update can't leak them.
 
+### Added Nov 22: The Obsessed and Eyes in the Darkness
+- **The Obsessed** (stalker): picks players in the Hollow as targets and stalks them there in many forms, spider forms included; it watches, flees, follows close, builds and copies builds, opens doors, swaps torches for redstone torches, and can carry a player off and drop them nearby or back where it picked them up. It never acts in another dimension: a targeted player who goes home is left alone and is stalked again on the next visit. Item and horse stealing are off. Its bedside scare can't happen (no sleeping in the Hollow). Its own lair dimension is switched off in the mod. Settings: `config/obsessed_configurations.toml`; the Hollow-only part is in Strata Tweaks.
+- **Eyes in the Darkness**: pairs of eyes that appear in the dark around a player, creep closer while unwatched and jump-scare (a short poison). Hollow only (`DimensionRules` in `config/eyesinthedarkness-server.toml`); one spawn attempt per player a minute.
+
 ## 3a. Scary but fair
 No mob kills a player without a chance to survive. The Hollow should be scary and still fun.
 - **Every threat has a warning and a counter.**

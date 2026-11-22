@@ -68,6 +68,14 @@ public final class StrataTweaks {
         NeoForge.EVENT_BUS.addListener(AbyssalAir::onPlayerTick);
         NeoForge.EVENT_BUS.addListener(DivingSuit::onIncomingDamage);
         NeoForge.EVENT_BUS.addListener(DivingSuit::onChangedDimension);
+        if (FMLEnvironment.dist.isDedicatedServer() && net.neoforged.fml.ModList.get().isLoaded("eyesinthedarkness")) {
+            NeoForge.EVENT_BUS.addListener(EyesCompat::onLevelLoad);
+        }
+        if (net.neoforged.fml.ModList.get().isLoaded("the_obsessed")) {
+            NeoForge.EVENT_BUS.addListener(ObsessedRules::onMount);
+            NeoForge.EVENT_BUS.addListener(ObsessedRules::onTravel);
+            NeoForge.EVENT_BUS.addListener(ObsessedRules::onPlayerTick);
+        }
     }
 
     public static boolean skipModStructureFixers() {

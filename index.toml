@@ -201,6 +201,10 @@ file = "config/explorerscompass-common.toml"
 hash = "b1b2fbbe5b027cdc30f63cb24071f3c8f4b83c26ddb7202035125f0258549788"
 
 [[files]]
+file = "config/eyesinthedarkness-server.toml"
+hash = "d3872e9d1846ba8b31d304fbe26914b63353d2e4f22ef1e5ac131b718f0f18a2"
+
+[[files]]
 file = "config/fancymenu/assets/strata/background.png"
 hash = "88a47bd763a9d53c3d9e3b9e04fa1903b2646bcc0c4380398452761741395624"
 
@@ -430,7 +434,7 @@ hash = "14ef1c5fbb54ffa00b29f4cd4ba23d7a5d1d2ff4dc8554c24a221ec6259b33d4"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "ae47b39ab6c77b7eb92d9f6bca431dae5c4e551fae38e11e9d7958ca341e217e"
+hash = "d8f9d72fbb8f06a743b8ccd331278fa5cb0934e232a53077c88fb433e2c526c7"
 
 [[files]]
 file = "config/integrateddynamics-common.toml"
@@ -487,6 +491,10 @@ hash = "82321f391564a7e6ed48ce02a46a0f26c6c4abcc9975f74b40b56ac73da34d39"
 [[files]]
 file = "config/obscuria/aquamirae-early.json"
 hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
+
+[[files]]
+file = "config/obsessed_configurations.toml"
+hash = "a714250c62a86ece2129c61858061de54342e1308b983af1705d0fbd7e662046"
 
 [[files]]
 file = "config/oritech-common.toml"
@@ -9385,6 +9393,11 @@ hash = "aa659a3438c8894b19c4c507b4f7cec9db4d2c3ba41b78b7561a83e740e15c61"
 metafile = true
 
 [[files]]
+file = "mods/eyes-in-the-darkness.pw.toml"
+hash = "06e15ae5f59571425b6c600b53c9e84e0489535b881b1d9a96d28c0422d93749"
+metafile = true
+
+[[files]]
 file = "mods/fairylights.pw.toml"
 hash = "e62fef8ace98c141c4faae9f296d1279fd7660ee9aec007064b0b24615b9a0ae"
 metafile = true
@@ -10075,6 +10088,11 @@ hash = "cdb921a12071376f7330d04bf8916aa77d0a57933406497216318433a149f078"
 metafile = true
 
 [[files]]
+file = "mods/obsessed.pw.toml"
+hash = "f58283cdd2382fda9abd81747330d02d771652d21f12e638cad21ec527b7ca76"
+metafile = true
+
+[[files]]
 file = "mods/occultism.pw.toml"
 hash = "f2670397219cb2c005d37d0fdc8f620d9f8a7c24680ba3bd480cbf3d5f6d972b"
 metafile = true
@@ -10401,7 +10419,7 @@ metafile = true
 
 [[files]]
 file = "mods/strata-tweaks-1.3.1.jar"
-hash = "73254432a4aef62a3aabd33e41177286cab0bb80a30a762db1da09ea4b96663a"
+hash = "23199b366947daf43cb49514215f3c2f4b646fec76b146f9604188167f5e29e3"
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"

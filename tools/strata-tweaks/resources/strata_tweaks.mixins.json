@@ -6,7 +6,8 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": ["RailwaysFixersMixin", "BrewinFixersMixin", "MobCategoryMixin", "ElytraSlotBoostMixin", "ElytraSlotTickMixin",
              "WhisperingSpiritsMixin", "LevelSeaLevelMixin", "DiverPressureMixin", "DeepSeasBacktanksMixin",
-             "BacktankUtilMixin", "BacktankBlockEntityMixin", "LootPetMessageMixin", "IntegratedDynamicsTeleportMixin", "WaystoneWaypointMixin", "RepairTalismanMixin", "ToolBreakMixin", "VampireInfectMixin"],
+             "BacktankUtilMixin", "BacktankBlockEntityMixin", "LootPetMessageMixin", "IntegratedDynamicsTeleportMixin", "WaystoneWaypointMixin", "RepairTalismanMixin", "ToolBreakMixin", "VampireInfectMixin",
+             "ObsessedHollowMixin", "ObsessedSleepMixin", "ObsessedBreakMixin", "ObsessedAbductMixin"],
   "client": ["FogRendererMixin", "NightVisionMixin", "ShoulderSurfingPickMixin", "BacktankRendererMixin", "ClientExtensionsMixin", "DarknessBlendMixin"],
   "injectors": {"defaultRequire": 1}
 }
