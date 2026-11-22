@@ -1361,6 +1361,10 @@ file = "kubejs/assets/strata/textures/item/tidecaller.png.mcmeta"
 hash = "0ac39bbed6164f84aea70b2716966415db03ccfc726d57adadf55b361797b75e"
 
 [[files]]
+file = "kubejs/client_scripts/hollow_flicker.js"
+hash = "77fac65bdbdf805ecac357dd3748477a6fd0b8abc8c13858f4db35abc59a9e46"
+
+[[files]]
 file = "kubejs/client_scripts/pokeworld_party_hud.js"
 hash = "81dc7c46ea6512841fe76f5ae810db14656e4f68753c66f5c200d3ce0cde1b89"
 
@@ -6981,6 +6985,10 @@ file = "kubejs/data/strata/loot_table/end_eyes/old_eye.json"
 hash = "3995832f62331cbfd9edfcfebd9ebd5ca0f14abfb16128f991ad78a3c4c87565"
 
 [[files]]
+file = "kubejs/data/strata/loot_table/hollow/camp.json"
+hash = "9d91c9e3f532a436089fc11ead72f267d5944972a143a1dd357611e3fcfb41cd"
+
+[[files]]
 file = "kubejs/data/strata/loot_table/inject/abyssal_pearl.json"
 hash = "fb299fd20d4348451547500fa034252d3a95f6ad02e5bb100fc315a30206d2b3"
 
@@ -8262,7 +8270,11 @@ hash = "9a6e26be3227dce2f98e1674985944823e8367d99766ca2529644ba2aefb8378"
 
 [[files]]
 file = "kubejs/server_scripts/hollow_dread.js"
-hash = "8bba661ad152036082747c15661365bca1815de8be5d329a5708391a3a32b3ab"
+hash = "4f8243b6e67ac4de3db88eb3dc5b4e65a520c66ecbd55672d2ab2c108e6ab95e"
+
+[[files]]
+file = "kubejs/server_scripts/hollow_presence.js"
+hash = "d8b4bce3de3b817ba982e0fdd55d751212a71c2d044ddc4382135e2bc0f271c7"
 
 [[files]]
 file = "kubejs/server_scripts/hollow_ravenous.js"
@@ -8410,7 +8422,7 @@ hash = "1bc3bddee40d64278be35a290bd99c85dcdf69f97088bf85b5fe366795b7c659"
 
 [[files]]
 file = "kubejs/startup_scripts/hollow_fog.js"
-hash = "0efbb16d7902ce8ebb90074b59ecd3e0ee3b280c26650117e5cfd7b0805087e2"
+hash = "a45c35fbc936e32a934a8925d646eb600a811056a66608dbf4cb66e3a757902a"
 
 [[files]]
 file = "kubejs/startup_scripts/pokeworld_portal.js"
@@ -10388,8 +10400,8 @@ hash = "ab2c89f6522d1d30ccec20d200e9a19418979edd8b19efa24b31f0464959e47b"
 metafile = true
 
 [[files]]
-file = "mods/strata-tweaks-1.3.0.jar"
-hash = "9f528c73697456a6323c1942ecfc4f0389b5342da9d1807f8db9e9afaea5b56c"
+file = "mods/strata-tweaks-1.3.1.jar"
+hash = "73254432a4aef62a3aabd33e41177286cab0bb80a30a762db1da09ea4b96663a"
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"

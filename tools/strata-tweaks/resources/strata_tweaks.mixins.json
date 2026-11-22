@@ -7,6 +7,6 @@
   "mixins": ["RailwaysFixersMixin", "BrewinFixersMixin", "MobCategoryMixin", "ElytraSlotBoostMixin", "ElytraSlotTickMixin",
              "WhisperingSpiritsMixin", "LevelSeaLevelMixin", "DiverPressureMixin", "DeepSeasBacktanksMixin",
              "BacktankUtilMixin", "BacktankBlockEntityMixin", "LootPetMessageMixin", "IntegratedDynamicsTeleportMixin", "WaystoneWaypointMixin", "RepairTalismanMixin", "ToolBreakMixin", "VampireInfectMixin"],
-  "client": ["FogRendererMixin", "NightVisionMixin", "ShoulderSurfingPickMixin", "BacktankRendererMixin", "ClientExtensionsMixin"],
+  "client": ["FogRendererMixin", "NightVisionMixin", "ShoulderSurfingPickMixin", "BacktankRendererMixin", "ClientExtensionsMixin", "DarknessBlendMixin"],
   "injectors": {"defaultRequire": 1}
 }

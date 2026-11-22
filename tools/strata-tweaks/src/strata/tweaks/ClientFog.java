@@ -13,10 +13,20 @@ import java.lang.invoke.MethodType;
 public final class ClientFog {
     private static volatile float far = -1f;
     private static volatile float red = -1f, green, blue;
+    private static volatile float darkness = 1f;
     private static MethodHandle setStart, setEnd, clearColor;
     private static boolean broken;
 
     private ClientFog() {}
+
+    /** How strongly an ambient (client-side) Darkness effect shows, 0 to 1: see DarknessBlendMixin. */
+    public static void setDarknessScale(float scale) {
+        darkness = Math.max(0f, Math.min(1f, scale));
+    }
+
+    public static float darknessScale() {
+        return darkness;
+    }
 
     /** A fog end distance in blocks, or anything <= 0 to leave the game's fog alone. */
     public static void set(float blocks) {

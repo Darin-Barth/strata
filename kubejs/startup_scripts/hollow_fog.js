@@ -21,6 +21,18 @@ const hollowFogLights = ['strata:pale_lantern', 'minecraft:glowstone', 'minecraf
   'minecraft:glow_berries', 'minecraft:jack_o_lantern', 'minecraft:magma_block']
 const hollowFogColor = [0.09, 0.085, 0.1]
 let hollowFogCurrent = hollowFogLit
+// The light flickers (hollow_presence.js sends 'hollow_flicker'; client_scripts/hollow_flicker.js writes it
+// into this object: client scripts may change what is in `global` but not add to it): 0 when steady, up to
+// the flicker's depth while it stutters.
+global.hollowFlicker = { until: 0, depth: 0 }
+const hollowFogFlicker = () => {
+  const f = global.hollowFlicker
+  if (!f) return 0
+  const now = Date.now()
+  if (now > f.until) return 0
+  const wave = 0.5 + 0.25 * Math.sin(now / 83) + 0.25 * Math.sin(now / 37)
+  return f.depth * Math.max(0.15, wave)
+}
 
 const hollowFogIsLight = id => {
   const s = String(id)
@@ -68,7 +80,7 @@ const hollowFogApply = (event, entity, inFluid) => {
     return -1
   }
   hollowFogCurrent += (target - hollowFogCurrent) * hollowFogEase
-  const far = Math.min(event.getFarPlaneDistance(), hollowFogCurrent)
+  const far = Math.min(event.getFarPlaneDistance(), hollowFogCurrent * (1 - 0.65 * hollowFogFlicker()))
   event.setNearPlaneDistance(Math.min(event.getNearPlaneDistance(), far * 0.1))
   event.setFarPlaneDistance(far)
   event.setCanceled(true)          // NeoForge only applies fog changes from a cancelled event
@@ -139,14 +151,34 @@ const hollowFogSetup = () => {
 // invisible with shaders on. What they do draw is the Darkness effect, so while a shader pack is in
 // use the client gives its own player a Darkness effect that exists on this client only (the server
 // never hears of it; no icon, no particles). Complementary shows it as a wall of black at about
-// 16 blocks. Holding a light fades it out. Ours is the ambient one: infinite while it holds, 22 ticks
+// 16 blocks. A held light used to switch it off, which left shader players a clear view (Darin, Nov 21):
+// with Strata Tweaks 1.3.1+ the effect stays on in the Hollow and is shown at part strength while a light
+// is held (ClientFog.setDarknessScale), pulsing to full when the light flickers. Older Strata Tweaks:
+// a held light fades it out as before. Ours is the ambient one: infinite while it holds, 22 ticks
 // while it fades; a real Darkness from the server (a dread event, a Warden) is left alone.
+const hollowFogShaderLit = 0.4
+let hollowFogShaderScale = 1
+let hollowFogShaderCanScale = null
 const hollowFogShaderFadeTicks = 22
 
 const hollowFogShaderTick = (mc, iris, darkness, MobEffectInstance) => {
   const player = mc.player
   if (!player) return
-  const want = iris.isShaderPackInUse() && hollowFogInHollow(player) && !hollowFogHoldsLight(player)
+  if (hollowFogShaderCanScale === null) {
+    hollowFogShaderCanScale = false
+    try {
+      if (hollowFogBridge !== null) { hollowFogBridge.setDarknessScale(1); hollowFogShaderCanScale = true }
+    } catch (e) {}
+  }
+  const inHollow = iris.isShaderPackInUse() && hollowFogInHollow(player)
+  const lit = inHollow && hollowFogHoldsLight(player)
+  if (hollowFogShaderCanScale) {
+    let flick = hollowFogFlicker()
+    let target = !inHollow ? 1 : lit ? hollowFogShaderLit + (1 - hollowFogShaderLit) * flick : 1
+    hollowFogShaderScale += (target - hollowFogShaderScale) * (flick > 0 ? 0.5 : 0.08)
+    hollowFogBridge.setDarknessScale(hollowFogShaderScale)
+  }
+  const want = inHollow && (hollowFogShaderCanScale || !lit)
   const cur = player.getEffect(darkness)
   const ours = cur !== null && cur.isAmbient()
   if (want) {

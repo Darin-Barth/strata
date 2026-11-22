@@ -121,7 +121,8 @@ const hollowDreadEvents = {
     hollowDreadSound(player, 'minecraft:entity.warden.heartbeat', player.x, player.y, player.z, 0.6, 0.9)
   },
 }
-const hollowDreadWeights = [['footsteps', 3], ['whisper', 2], ['phantom', 3], ['torch', 2], ['watcher', 3], ['fog', 2]]
+// The torch flicker and the Watcher moved to hollow_presence.js (torches gutter out for good; the Follower).
+const hollowDreadWeights = [['footsteps', 2], ['whisper', 2], ['phantom', 3], ['fog', 2]]
 
 PlayerEvents.tick(event => {
   const player = event.player
@@ -160,7 +161,8 @@ PlayerEvents.tick(event => {
     if (roll < 0) { name = hollowDreadWeights[i][0]; break }
   }
   const fired = hollowDreadEvents[name](player)
-  if (fired !== false) state.next = Date.now() + hollowDreadCooldownMs + Math.random() * 35000
+  // The higher a player's dread (hollow_presence.js), the sooner the next one: down to half the wait.
+  if (fired !== false) state.next = Date.now() + (hollowDreadCooldownMs + Math.random() * 35000) * hollowPresencePace(player)
 })
 
 // Leftover watchers from a restart.
