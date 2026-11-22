@@ -65,6 +65,9 @@ public final class StrataTweaks {
         modBus.addListener(Omnistrata::registerPayloads);
         modBus.addListener(Omnistrata::addToTabs);
         if (FMLEnvironment.dist.isClient()) strata.tweaks.client.OmnistrataClient.init(modBus);
+        modBus.addListener(Broadcast::registerPayloads);
+        NeoForge.EVENT_BUS.addListener(Broadcast::registerCommands);
+        if (FMLEnvironment.dist.isClient()) strata.tweaks.client.BroadcastClient.init(modBus);
         NeoForge.EVENT_BUS.addListener(AbyssalAir::onPlayerTick);
         NeoForge.EVENT_BUS.addListener(DivingSuit::onIncomingDamage);
         NeoForge.EVENT_BUS.addListener(DivingSuit::onChangedDimension);

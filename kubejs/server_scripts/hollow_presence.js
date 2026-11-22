@@ -260,12 +260,13 @@ const hollowPresenceHunt = (player, st, now) => {
   server.runCommandSilent(`stopsound ${player.username}`)
   hollowDreadSound(player, 'grim_and_bleak:riser', player.x, player.y + 1, player.z, 1.0, 0.8)
   hollowPresenceFlicker(player, 5000, 1.0)
-  server.scheduleInTicks(50, () => {
+  // The emergency broadcast (Strata Tweaks, Broadcast) takes over the screen for 14 s: black until its third
+  // line, then the world shows through. The Dweller arrives on its last line, "Do not look behind you".
+  server.scheduleInTicks(30, () => {
     if (!hollowDreadOk(player)) return
-    player.displayClientMessage(Text.of('It has stopped hiding.').color(0x7A1010).italic(), true)
-    hollowDreadSound(player, 'sanity_renewed:heartbeat', player.x, player.y + 1, player.z, 1.0, 1.2)
+    server.runCommandSilent(`hollowbroadcast ${player.username}`)
   })
-  server.scheduleInTicks(110, () => {
+  server.scheduleInTicks(262, () => {
     if (!hollowDreadOk(player) || !st.hunt || hollowBeaconNear(player)) { st.hunt = null; return }
     for (let tries = 0; tries < 8; tries++) {
       let p = hollowPresencePoint(player, hollowDreadRand(120, 240), hollowDreadRand(14, 18))

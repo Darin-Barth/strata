@@ -33,5 +33,10 @@
   "item.strata_tweaks.omnistrata.put_away": "Put away",
   "item.strata_tweaks.omnistrata.pick": "Choose a tool",
   "key.strata_tweaks.omnistrata": "Omnistrata: choose a tool (hold)",
-  "key.categories.strata_tweaks": "Strata"
+  "key.categories.strata_tweaks": "Strata",
+  "broadcast.strata_tweaks.header": "EMERGENCY ALERT",
+  "broadcast.strata_tweaks.line0": "*** THIS IS NOT A TEST ***",
+  "broadcast.strata_tweaks.line1": "IT HAS STOPPED HIDING",
+  "broadcast.strata_tweaks.line2": "REACH A LIT PALE BEACON",
+  "broadcast.strata_tweaks.line3": "DO NOT LOOK BEHIND YOU"
 }

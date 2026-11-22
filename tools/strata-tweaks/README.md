@@ -44,6 +44,18 @@ both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_t
   handler subscribed with `Dist.CLIENT`, so on a dedicated server it is never attached and no eyes appear on their own.
   `EyesCompat` calls that handler on a dedicated server (single player already works). Where they spawn is the mod's own
   `DimensionRules` in `config/eyesinthedarkness-server.toml`. Drop this once the mod fixes the subscription.
+- **The Hollow's emergency broadcast (1.3.1, Nov 22, Darin's idea).** `/hollowbroadcast <players>` (ops; the hunt in
+  `hollow_presence.js` runs it) sends an empty, optional payload (`Broadcast`), and `client/BroadcastClient` takes the
+  screen over for 14 s with a HUD layer above everything: black with static, a red "EMERGENCY ALERT" header while an
+  alert tone plays, then four lines as a voice reads them. The screen is black until "It has stopped hiding"; after that
+  the world shows through at half strength, because the next lines tell the player to move. The player keeps control
+  throughout, it only runs in the Hollow, and the static is dim and slow (no bright full-screen flashing). The sound
+  (`sounds/broadcast.ogg`) and the static tile are built by `art/make_broadcast.py <dir with line0..4.wav>` (needs
+  numpy and soundfile): tone, static and hum are generated; the voice lines are 22.05 kHz mono WAV files from the
+  Windows speech synthesizer (Microsoft David, rate -3: "This is an emergency alert." / "This is not a test." / "It has
+  stopped hiding." / "Reach a lit Pale Beacon." / "Do not look behind you."), which the script slows, narrows to a
+  radio band and overdrives. The script prints when each line starts; those times are `CUES` in `BroadcastClient` and
+  the Dweller's delay in `hollow_presence.js` (262 ticks). Seen on a Mac test client; the sound has not been heard.
 
 Each mod-specific mixin only applies when that mod is installed (`mixin/Plugin.java`).
 
