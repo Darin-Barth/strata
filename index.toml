@@ -7318,7 +7318,7 @@ hash = "7a707b63cf4a6559ed92d8bf64cd518eaeca70dfb875347fcdd70004505ef241"
 
 [[files]]
 file = "kubejs/data/strata/neoforge/biome_modifier/hollow_no_filler.json"
-hash = "2bd5f70565528bf80a47bf6824f9a92221d5615dff77f04242ea3ee2dbaa93d9"
+hash = "4fcf43645c3e67778ce1bd3eed2ea802be6cb7fc270f2286f6268fb6d6a3db1e"
 
 [[files]]
 file = "kubejs/data/strata/puffish_skills/categories/fishing/category.json"
@@ -8270,7 +8270,7 @@ hash = "8adb439521a645af3a3b85bcafaf35deb3581d802dd5d255c09cd57fea5fabc2"
 
 [[files]]
 file = "kubejs/server_scripts/hollow_rules.js"
-hash = "461f53e90b8e774f0047743f964491d08adb618e1ddab1ed91066bff2b0134b9"
+hash = "4f76971982181906baa258dd131d0195b4ac20a661efc5538050cc4be45540a1"
 
 [[files]]
 file = "kubejs/server_scripts/pokeworld_portal_placement.js"

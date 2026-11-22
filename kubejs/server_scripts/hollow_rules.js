@@ -93,3 +93,45 @@ EntityEvents.death(event => {
   if (count <= 0) return
   event.server.runCommandSilent(`execute in ${hollowDimensionId} run summon minecraft:item ${entity.x} ${entity.y + 0.5} ${entity.z} {Item:{id:"strata:hollow_ember",count:${count}}}`)
 })
+
+// Panascraft's Skeleton Wolf is added to every biome and never despawns (it is a tameable animal that
+// marks itself persistent), so in the Hollow they piled up until they were a third of everything alive
+// there and little else could spawn (Darin, Nov 21). Their spawn entry is removed from the Hollow's
+// biomes (hollow_no_filler.json); this clears the ones already there as their chunks load. Tamed ones stay.
+EntityEvents.spawned('panascraftrpgmod:skeleton_wolf', event => {
+  let wolf = event.entity
+  if (!hollowIn(wolf)) return
+  let tame = false
+  try { tame = wolf.isTame() } catch (e) {}
+  if (!tame) event.cancel()
+})
+
+// A light in the hand counts as standing in light for sanity (Darin, Nov 21). Sanity: Renewed only reads
+// the light level of the block the player stands in, and a held lantern lights nothing on the server, so
+// walking with one drained sanity as if in the dark. Once a second in the Hollow, a held light gives back
+// the mod's darkness drain (0.15% a second at light 4 or less) and adds its "in the light" gain (0.08%,
+// below light 10). The mod stores insanity from 0 (sane) to 1.
+const hollowHeldLights = ['strata:pale_lantern', 'minecraft:glowstone', 'minecraft:sea_lantern', 'minecraft:end_rod',
+  'minecraft:shroomlight', 'minecraft:ochre_froglight', 'minecraft:verdant_froglight', 'minecraft:pearlescent_froglight',
+  'minecraft:glow_berries', 'minecraft:jack_o_lantern', 'minecraft:magma_block']
+const hollowIsHeldLight = stack => {
+  if (stack.isEmpty()) return false
+  const s = String(stack.id)
+  return hollowHeldLights.indexOf(s) >= 0 || s.indexOf('lantern') >= 0 || s.indexOf('torch') >= 0 || s.indexOf('glow_stick') >= 0
+}
+const hollowHeldLightGain = player => {
+  if (!hollowIsHeldLight(player.getMainHandItem()) && !hollowIsHeldLight(player.getOffhandItem())) return 0
+  const light = player.level.getMaxLocalRawBrightness(player.blockPosition())
+  if (light >= 10) return 0
+  return light <= 4 ? 0.0023 : 0.0008
+}
+PlayerEvents.tick(event => {
+  const player = event.player
+  if (player.tickCount % 20 !== 0 || !hollowIn(player)) return
+  try {
+    let gain = hollowHeldLightGain(player)
+    if (gain <= 0) return
+    let s = player['sanity_renewed$getSanity']()
+    if (s.getSanity() > 0) s.setSanity(Math.max(0, s.getSanity() - gain))
+  } catch (e) {}
+})

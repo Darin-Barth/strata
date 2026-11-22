@@ -95,3 +95,5 @@ No mob kills a player without a chance to survive. The Hollow should be scary an
 - The Graveyard 4.0 is a recent release and needs VillagersTradingPlus.
 - What Hollow Ember gates: `docs/gate-map.md` and `docs/hollow-progression.md`.
 - Difficulty: the Hollow's mobs keep their designed stats, like bosses.
+
+- **Held lights and sanity (Nov 21):** a light in either hand (the same list the fog uses) counts as standing in light for Sanity: Renewed, which otherwise only reads the block light where the player stands (`hollow_rules.js`). Panascraft's Skeleton Wolf is kept out of the Hollow (it never despawns and filled the dimension).

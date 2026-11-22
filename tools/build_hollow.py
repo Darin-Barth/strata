@@ -288,9 +288,11 @@ def main():
     # Mobs that other mods add to every biome's monster list but that can never spawn on the Hollow's
     # surface (Quark's Stoneling and Toretoise, Alex's Mobs' Farseer, Mowzie's Grottol): together about
     # 230 weight of failed spawn attempts, which left Grim & Bleak's biomes almost empty.
+    # Panascraft's Skeleton Wolf (any biome, never despawns) piled up to a third of everything alive there.
     write(out, f"{NS}/neoforge/biome_modifier/hollow_no_filler.json", {
         "type": "neoforge:remove_spawns", "biomes": hb,
-        "entity_types": ["quark:stoneling", "quark:toretoise", "alexsmobs:farseer", "mowziesmobs:grottol"]})
+        "entity_types": ["quark:stoneling", "quark:toretoise", "alexsmobs:farseer", "mowziesmobs:grottol",
+                         "panascraftrpgmod:skeleton_wolf"]})
     # Grim & Bleak: its two portal ruins that sit in Overworld biomes, and its any-biome ore.
     with zipfile.ZipFile(args.grim) as z:
         for s in ("grim_portal_2", "grim_portal_4"):
