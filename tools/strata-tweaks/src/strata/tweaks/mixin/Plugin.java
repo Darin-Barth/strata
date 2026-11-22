@@ -28,6 +28,7 @@ public final class Plugin implements IMixinConfigPlugin {
         if (mixinClassName.endsWith(".RepairTalismanMixin")) return loaded("forsaken_relics");
         if (mixinClassName.endsWith(".WaystoneWaypointMixin")) return loaded("w2w2") && loaded("waystones");
         if (mixinClassName.contains(".Obsessed")) return loaded("the_obsessed");
+        if (mixinClassName.contains(".Cobblemon")) return loaded("cobblemon");
         return true;
     }
 

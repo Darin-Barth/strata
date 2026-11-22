@@ -44,6 +44,12 @@ both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_t
   handler subscribed with `Dist.CLIENT`, so on a dedicated server it is never attached and no eyes appear on their own.
   `EyesCompat` calls that handler on a dedicated server (single player already works). Where they spawn is the mod's own
   `DimensionRules` in `config/eyesinthedarkness-server.toml`. Drop this once the mod fixes the subscription.
+- **Wild Pokémon only in the Pokémon world (1.3.1, Nov 22).** Cobblemon 1.8.2 reads its `worldSpawningBlocklist` in the
+  per-player spawner only (`ServerPlayerMixin`). A Poké Snack block (`PokeSnackBlockEntity.randomTick` / `attemptSpawn`)
+  and a Poké Rod (`PokeRodFishingBobberEntity.getPokemonSpawnChance`) run their own spawners. `CobblemonSnackMixin`
+  cancels the first two and `CobblemonFishingMixin` returns a chance of 0 unless the dimension is `pokeworld:pokeworld`
+  (`PokeworldRules`). Tested: a snack in the Overworld did nothing, one in the Pokémon world was eaten; fishing not
+  tried. Re-check after a Cobblemon update (the mixins fail loudly at start-up), and look for new spawner types.
 - **The Hollow's emergency broadcast (1.3.1, Nov 22, Darin's idea).** `/hollowbroadcast <players>` (ops; the hunt in
   `hollow_presence.js` runs it) sends an empty, optional payload (`Broadcast`), and `client/BroadcastClient` takes the
   screen over for 14 s with a HUD layer above everything: black with static, a red "EMERGENCY ALERT" header while an
