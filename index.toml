@@ -8274,7 +8274,7 @@ hash = "4f8243b6e67ac4de3db88eb3dc5b4e65a520c66ecbd55672d2ab2c108e6ab95e"
 
 [[files]]
 file = "kubejs/server_scripts/hollow_presence.js"
-hash = "d8b4bce3de3b817ba982e0fdd55d751212a71c2d044ddc4382135e2bc0f271c7"
+hash = "d122ef6bb9247d795a0e2b809a017608d0ef17ef9806ff3283c0d8746296fba7"
 
 [[files]]
 file = "kubejs/server_scripts/hollow_ravenous.js"

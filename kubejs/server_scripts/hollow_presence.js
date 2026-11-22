@@ -516,7 +516,7 @@ const hollowPresenceSecond = (player, st, now) => {
     st.echoLate = 2
   }
   // The Follower.
-  if (stage >= 4 && now > st.huntAfter && (st.dread >= 95 || insanity >= 0.9)) { hollowPresenceHunt(player, st, now); return }
+  if (stage >= 4 && now > st.huntAfter) { hollowPresenceHunt(player, st, now); return }
   if (stage >= 1 && !st.stalker && now > st.nextStalk) {
     st.nextStalk = now + hollowDreadRand(70, 120) * 1000 / (stage >= 3 ? 2 : 1)
     hollowPresenceManifest(player, st, Math.min(stage, 3), now)
