@@ -7977,6 +7977,10 @@ file = "kubejs/data/strata/worldgen/structure_set/abyssal/wrecks.json"
 hash = "74dfe28e7b5ddb9db1772977e25baa5cf8bfbfef3f9ad62c7f54a6502d3ff137"
 
 [[files]]
+file = "kubejs/data/strata_tweaks/tags/item/omnistrata_tools.json"
+hash = "dc4250004b22cb6880093f1f7458bbd4014461e97041de26d923fcad24afb4b2"
+
+[[files]]
 file = "kubejs/data/the_ravenous/advancement/the_ravenous_advancement.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 

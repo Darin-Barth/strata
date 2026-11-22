@@ -3,7 +3,7 @@
 Changes committed on master since the last release (**v1.6.0**; notes in the GitHub release) that haven't been released yet. Policy: changes ship together in one update (merge to `master` + new `.mrpack` release + server restart); only a critical hotfix goes out on its own. Queued work can be backed up to the GitHub branch `next-update` (`git push origin master:refs/heads/next-update`); the server only follows `master`.
 
 ## Changes
-(none yet)
+- **The Omnistrata takes Ars Nouveau's Dominion Wand (Darin, Nov 21, server-side):** added to the item tag `strata_tweaks:omnistrata_tools` from `kubejs/data/strata_tweaks/tags/item/omnistrata_tools.json`, the pack-side list for additions (the mod's own list stays as built). Checked on a test server that the wand is accepted; not tried in a player's hands.
 
 ## Still to check in play (released untested)
 - **Omnistrata (Nov 21):** walking while the wheel is open was not tried with real keys (the test tools can't hold two keys). The wheel's label is drawn under chat lines when chat is showing. Talisman mending of stowed tools was seen for the regular pulse only; its lifeline, aura and soul mending paths were not tried on a stowed tool, and tools don't mend while the Omnistrata's screen is open.
