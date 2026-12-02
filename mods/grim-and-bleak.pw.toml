@@ -1,16 +1,16 @@
 name = "Grim & Bleak"
-filename = "grim_and_bleak-2.7.1-neoforge-1.21.1.jar"
+filename = "grim_and_bleak-2.5.2-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/RpyTo7KH/versions/Ie2IJvBw/grim_and_bleak-2.7.1-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/RpyTo7KH/versions/x4IDBdv8/grim_and_bleak-2.5.2-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "3d581c2bf1db8ec4c3dda371e3cfaa49dd3796290f4a45b3caa8e8d30c95e92a2cedbaba1a0c9cf6394034e7b114aaa6d46fa05da52ed3bcccfc94ce42008554"
+hash = "b2d04d89333dd4da4636275e49ad9c59f347e64dbc48e169253eefbd9b2828c5652a41c3ac812c1dfeeb22a7f77f51a407fff00e02378457b7cc007d54a52d1e"
 
 [update]
 [update.modrinth]
 mod-id = "RpyTo7KH"
-version = "Ie2IJvBw"
+version = "x4IDBdv8"
 [update.curseforge]
-file-id = 9654192
+file-id = 7333573
 project-id = 1085994
