@@ -209,15 +209,48 @@ public final class DivingSuit {
         return depthOf(tier(entity), copper);
     }
 
-    /** Backtanks the helmet may breathe from although none is worn: any carried, while a suit chestplate is on. */
+    /**
+     * Backtanks the helmet may breathe from although none is in the chest slot: any carried or worn on the back,
+     * while the full suit is on (all four pieces; Darin, Dec 1: a real diver wears everything. Before that the
+     * chestplate alone was enough). Create's own way, a tank in the chest slot with just the helmet, is untouched.
+     */
     public static List<ItemStack> carriedBacktanks(LivingEntity entity) {
-        if (!(entity instanceof Player player) || pieceTier(player.getItemBySlot(EquipmentSlot.CHEST)) < 1) return List.of();
+        if (!(entity instanceof Player player) || tier(player) < 1) return List.of();
         List<ItemStack> tanks = new ArrayList<>();
         for (ItemStack stack : player.getInventory().items) {
             if (stack.is(AIR_SOURCES)) tanks.add(stack);
         }
         if (player.getOffhandItem().is(AIR_SOURCES)) tanks.add(player.getOffhandItem());
+        addWornOnBack(player, tanks);
         return tanks;
+    }
+
+    private static Method curiosInventory, equippedCurios;
+    private static boolean curiosMissing;
+
+    /**
+     * Backtanks in a Curios slot (the tag curios:back lets them into the Back slot), so the chest slot is free for
+     * the suit's chestplate. Curios is not on this mod's class path, hence the reflection.
+     */
+    private static void addWornOnBack(Player player, List<ItemStack> tanks) {
+        if (curiosMissing) return;
+        try {
+            if (curiosInventory == null) {
+                if (!net.neoforged.fml.ModList.get().isLoaded("curios")) { curiosMissing = true; return; }
+                curiosInventory = Class.forName("top.theillusivec4.curios.api.CuriosApi").getMethod("getCuriosInventory", LivingEntity.class);
+                equippedCurios = Class.forName("top.theillusivec4.curios.api.type.capability.ICuriosItemHandler").getMethod("getEquippedCurios");
+            }
+            java.util.Optional<?> handler = (java.util.Optional<?>) curiosInventory.invoke(null, player);
+            if (handler.isEmpty()) return;
+            net.neoforged.neoforge.items.IItemHandler worn = (net.neoforged.neoforge.items.IItemHandler) equippedCurios.invoke(handler.get());
+            for (int i = 0; i < worn.getSlots(); i++) {
+                ItemStack stack = worn.getStackInSlot(i);
+                if (stack.is(AIR_SOURCES)) tanks.add(stack);
+            }
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            curiosMissing = true;
+            org.slf4j.LoggerFactory.getLogger("strata_tweaks").warn("Backtanks worn on the back are not read: Curios' API has changed", e);
+        }
     }
 
     // ---- backtanks ----

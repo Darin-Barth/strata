@@ -44,6 +44,14 @@ both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_t
   handler subscribed with `Dist.CLIENT`, so on a dedicated server it is never attached and no eyes appear on their own.
   `EyesCompat` calls that handler on a dedicated server (single player already works). Where they spawn is the mod's own
   `DimensionRules` in `config/eyesinthedarkness-server.toml`. Drop this once the mod fixes the subscription.
+- **Backtank on the back (1.3.1, Dec 1, Darin).** `data/curios/tags/item/back.json` lets every backtank
+  (`#create:pressurized_air_sources`) into the Curios Back slot, and `DivingSuit.carriedBacktanks` also returns tanks
+  worn in a Curios slot (through reflection: Curios is not on the class path), so the chest slot is free for the suit's
+  chestplate. A carried or back-worn tank now gives air only with the full suit on (all four pieces; before, the
+  chestplate alone was enough). Create's own way, a tank in the chest slot with just a diving helmet, is unchanged.
+  Tested on a test server: the tag accepts the tank, a tank on the back drained about 1 air a second under water with
+  the full copper suit, and was not seen by the suit with the leggings off. Not checked: the air bar on the client; the
+  tank is not drawn on the player's back. Built with a JDK 25 compiler (`--release 21`), which works as well as 21.
 - **Wild Pokémon only in the Pokémon world (1.3.1, Nov 22).** Cobblemon 1.8.2 reads its `worldSpawningBlocklist` in the
   per-player spawner only (`ServerPlayerMixin`). A Poké Snack block (`PokeSnackBlockEntity.randomTick` / `attemptSpawn`)
   and a Poké Rod (`PokeRodFishingBobberEntity.getPokemonSpawnChance`) run their own spawners. `CobblemonSnackMixin`
