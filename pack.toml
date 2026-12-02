@@ -1,12 +1,12 @@
 name = "Strata"
 author = "Darin"
-version = "1.6.0"
+version = "1.7.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ab815e8bd9c32873cd4c285be83661226efd694d8249693b82d1cbf819dd87df"
+hash = "1c26595c9480e969a90b61540f8d984c0c64fbe14332036007780ee5acd2b678"
 
 [versions]
 minecraft = "1.21.1"
