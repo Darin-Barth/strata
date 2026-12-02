@@ -1,16 +1,16 @@
 name = "Aaron"
-filename = "aaron-1.21.1-1.21.0-build.39.jar"
+filename = "aaron-1.21.1-1.24.1-build.54.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/usfxOp9L/versions/9OGHCJcW/aaron-1.21.1-1.21.0-build.39.jar"
+url = "https://cdn.modrinth.com/data/usfxOp9L/versions/N6LMneA4/aaron-1.21.1-1.24.1-build.54.jar"
 hash-format = "sha512"
-hash = "4d564a177da836d48375a62ae465259f40c7ada71b2885d510e73c3e04078e8d11b08ce438369186109704bda325f551c88a385b498df328c6f60efab84c130d"
+hash = "edbabe2b08f77fb45f4193b096362098851f03f7eb39004d57b82a52ca42603528133b2c5587d437a077c3b4bfb6f16a714215db2d8d5d99953c14f9a2a2805e"
 
 [update]
 [update.modrinth]
 mod-id = "usfxOp9L"
-version = "9OGHCJcW"
+version = "N6LMneA4"
 [update.curseforge]
-file-id = 8938021
+file-id = 9935070
 project-id = 1384284

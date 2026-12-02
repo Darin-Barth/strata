@@ -1,16 +1,16 @@
 name = "VillagersTradingPlus"
-filename = "villagertradingplus-neoforge-mc1.21.1-1.1.0.jar"
+filename = "villagertradingplus-neoforge-mc1.21.1-1.1.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/DhOXUfnP/versions/Ytd38SYV/villagertradingplus-neoforge-mc1.21.1-1.1.0.jar"
+url = "https://cdn.modrinth.com/data/DhOXUfnP/versions/6KPiLeG9/villagertradingplus-neoforge-mc1.21.1-1.1.1.jar"
 hash-format = "sha512"
-hash = "6b3c19820a2deacd9ceb9da4c8f011856002ea1570f6d2c4057f6e9ff2cc4a7f8d92cb19b188287e931360347ca9ff3f12d0210d45b217ec5bdc30594660d6ee"
+hash = "839d4a6a720c82afd2db7c1cf1683f1ddbe8afc3d6df266d0803d1afe7f0b149234ec6dd79d0f789e2fb7ce789b181941be3a8fefe8cc46f656bccb915f78d2b"
 
 [update]
 [update.modrinth]
 mod-id = "DhOXUfnP"
-version = "Ytd38SYV"
+version = "6KPiLeG9"
 [update.curseforge]
-file-id = 9291006
+file-id = 9346744
 project-id = 1635301

@@ -1,16 +1,16 @@
 name = "Advanced Core Info (ACI)"
-filename = "AdvancedCoreInfo-neoforge-1.21.1-1.5.0.jar"
+filename = "AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/BaR4ijFC/versions/xaWwatoU/AdvancedCoreInfo-neoforge-1.21.1-1.5.0.jar"
+url = "https://cdn.modrinth.com/data/BaR4ijFC/versions/568y4Xkr/AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar"
 hash-format = "sha512"
-hash = "cbf59540e3317b424cadf96497091a8c69c799ff6727e3c67719e46156bf5f5e4d4253670e5035c8b40b259cf6d05c0413279b859c0ad933448f7d8b36ade4fe"
+hash = "09bf017c0bd7592fb20fd10f9fa6589a7ac0dd148a2cc68194b1bc0573cb2e956ce9f3164365bf5311ef9474646e03084af1ccbaf8fb91c92edc44af55c44104"
 
 [update]
 [update.modrinth]
 mod-id = "BaR4ijFC"
-version = "xaWwatoU"
+version = "568y4Xkr"
 [update.curseforge]
-file-id = 9212278
+file-id = 9817262
 project-id = 1661923

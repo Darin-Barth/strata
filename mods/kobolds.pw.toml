@@ -1,16 +1,16 @@
 name = "Kobolds"
-filename = "Kobolds-4.0.2.jar"
+filename = "Kobolds-4.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ufaxN0Ay/versions/TiHomHFQ/Kobolds-4.0.2.jar"
+url = "https://cdn.modrinth.com/data/ufaxN0Ay/versions/jVrbzr5J/Kobolds-4.0.3.jar"
 hash-format = "sha512"
-hash = "d6ebccbacb5319e2751f32c59ce152d2eedfd42089c8bb6e20d7010da96f0290b938fb4114fc36316eca7d0c8e3a7ce7d92097385e73b72963a1bb1836540359"
+hash = "5abe70b84ad14bb73d70d1715d53ae8a86d71d17cac9f294f60e31ed23cc4d456f537705d36019bf59b5b9794514d1ce705de53dfabfbf338c5d0c3de6610f75"
 
 [update]
 [update.modrinth]
 mod-id = "ufaxN0Ay"
-version = "TiHomHFQ"
+version = "jVrbzr5J"
 [update.curseforge]
-file-id = 9257299
+file-id = 9944131
 project-id = 484967

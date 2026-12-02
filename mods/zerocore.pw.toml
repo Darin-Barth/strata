@@ -1,16 +1,16 @@
 name = "ZeroCore"
-filename = "ZeroCore2-1.21.1-2.4.9.jar"
+filename = "ZeroCore2-1.21.1-2.4.21.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rHpb85Mf/versions/6AlNHOWo/ZeroCore2-1.21.1-2.4.9.jar"
+url = "https://cdn.modrinth.com/data/rHpb85Mf/versions/M5tJMJmD/ZeroCore2-1.21.1-2.4.21.jar"
 hash-format = "sha512"
-hash = "955cbf2729f03e539e069231d0015f5dcc74cecdf1d5de51cc942bc9397e789cae0e5fd941a6a73bc6ce11d046ba7cb66cca02f6fc4fd7f48fa05fe1bd0f5884"
+hash = "c7cc17ed56eca1c0746b3391506ff207747540466efe7285f9217f08d01f30e140fe1c2b4575b45033c6a3c49267db8cb099f9f04124b5d7004bf2352019eb00"
 
 [update]
 [update.modrinth]
 mod-id = "rHpb85Mf"
-version = "6AlNHOWo"
+version = "M5tJMJmD"
 [update.curseforge]
-file-id = 5719850
+file-id = 7344742
 project-id = 247921

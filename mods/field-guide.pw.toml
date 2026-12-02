@@ -1,16 +1,16 @@
 name = "Field Guide"
-filename = "fieldguide-1.22.4+1.21.1-neoforge.jar"
+filename = "fieldguide-1.26.0+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/72RRCWM6/versions/ALACNhoR/fieldguide-1.22.4%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/72RRCWM6/versions/U4FczxFF/fieldguide-1.26.0%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "5bb854764e4174d1c4de8614a4409604506e65625c233752aae02c60855c6b1777dcb950cf4af32606d1ddaef380c5632c48924ca787c71d9b9735b39151b43a"
+hash = "9e15902b58675ce8dc6b8faa52c8fd649ce705f14b324c523da67688f19be62386beb5efc08be2fe45fe95e3e8fa676d44c7b7e09c5dd83a47d6d12034b89326"
 
 [update]
 [update.modrinth]
 mod-id = "72RRCWM6"
-version = "ALACNhoR"
+version = "U4FczxFF"
 [update.curseforge]
-file-id = 9315745
+file-id = 9806692
 project-id = 1470590

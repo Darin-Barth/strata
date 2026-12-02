@@ -1,16 +1,16 @@
 name = "L_Ender 's Cataclysm Delight"
-filename = "lendersdelight-1.21.1-1.0.10b.jar"
+filename = "lendersdelight-1.21.1-1.0.10d.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/a48R8AGk/versions/cl5zVy2S/lendersdelight-1.21.1-1.0.10b.jar"
+url = "https://cdn.modrinth.com/data/a48R8AGk/versions/57Kh7lwK/lendersdelight-1.21.1-1.0.10d.jar"
 hash-format = "sha512"
-hash = "066945d8d2d80d33788bee50b0c4c3b86b5d43e3e56155fe0f5bb86c79bc46b5f1e854737515343030d5ac535b5ee5c48e28cef6fdb2f299a00eb5c2ba8af37a"
+hash = "81dc0b89dac1eba8419904f625f8bdf7dffa848066b869eb46ec12225ea684fde59eb8bb2f4f3ffc2394549bde21c5f86fdaf44f30cfd68d7a6fedc793bcf6d8"
 
 [update]
 [update.modrinth]
 mod-id = "a48R8AGk"
-version = "cl5zVy2S"
+version = "57Kh7lwK"
 [update.curseforge]
-file-id = 8232955
+file-id = 9827187
 project-id = 1165928
