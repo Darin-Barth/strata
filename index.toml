@@ -434,7 +434,7 @@ hash = "14ef1c5fbb54ffa00b29f4cd4ba23d7a5d1d2ff4dc8554c24a221ec6259b33d4"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "d8f9d72fbb8f06a743b8ccd331278fa5cb0934e232a53077c88fb433e2c526c7"
+hash = "8fb516f702b2bb74a29f72ecdebdfce738963d60c75a451dcee81cb22bf5e154"
 
 [[files]]
 file = "config/integrateddynamics-common.toml"
@@ -8649,7 +8649,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-conflux.pw.toml"
-hash = "313878ee6460ebf07fdaa9b9c3b42bbcec5a92818f834a297e2dbb607321a695"
+hash = "38f527439f1bee5df055bf3b97e8981a017954024369b25df7a1440441d27c4f"
 metafile = true
 
 [[files]]
@@ -8664,7 +8664,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-elemental.pw.toml"
-hash = "8e9f867e9c0ff53e08e779ae54fd1bbead92f1d7323b75369e64ade719d5d7c1"
+hash = "729ebaec520981cb02bbf75011d7ad8ff4112b0252eb60bfb206e65e4ee10552"
 metafile = true
 
 [[files]]
@@ -8679,12 +8679,12 @@ metafile = true
 
 [[files]]
 file = "mods/ars-nouveau.pw.toml"
-hash = "6ac6d040b795ad1a71641505d4911aa31c588b3ae9a22166f79b595fc9f881bf"
+hash = "2d6ff52cf15e163b3b71d8a1149efd1fd0f99cf30ff5b5262bfcad333bc7c921"
 metafile = true
 
 [[files]]
 file = "mods/ars-ocultas.pw.toml"
-hash = "6aeb0adeebcbc1e3a571c4fa7123c219ae6598569e2f753f62c3a016782ce3d1"
+hash = "b883ac5789e6fe72e2c5df93127c6faae28c4001687ae8842dd47e201d1da54d"
 metafile = true
 
 [[files]]
@@ -8694,7 +8694,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-trinkets.pw.toml"
-hash = "5307d6d504e7a1dad915085e22881f29092a727e33c051bc52ee3bc5e5c72188"
+hash = "f751a18e4acb2373e26593b141209e89c425eccd6f0b9e8d2a38ff46f097cb50"
 metafile = true
 
 [[files]]
@@ -8849,7 +8849,7 @@ metafile = true
 
 [[files]]
 file = "mods/cataclysm-spellbooks.pw.toml"
-hash = "3f717e3a10929f7a96d08611abc22a3d9a5a8a45a16a31ef7556dd690a26dbe1"
+hash = "558838f99840f1662e6129098e60dd86280de953767a571ede0c57b8f487e432"
 metafile = true
 
 [[files]]
@@ -9709,12 +9709,12 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "74f428730ecf70a307da6fac4ef2516fe7489b125c314c5d342c96ed6ef12444"
+hash = "cf48d616d1ff2c2a1d43b2c3d6a9a13969ce7e1ccd7c766826df53c8d1665f18"
 metafile = true
 
 [[files]]
 file = "mods/irons-nouveau.pw.toml"
-hash = "2db93ea83a0b72b3d6f4066748c18072520d1c7df5e1774c6687c596f7c023b9"
+hash = "bcba4583cd7e54e1d39965757c87817d3c5b0fdebf4c4269f652dead6541f92b"
 metafile = true
 
 [[files]]
@@ -9724,7 +9724,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "c36eedcbd2e5cf646ff2235985adf57eab38a886a715ab8b4a2a1668d1f8b411"
+hash = "294bab8dcc09d5d5911d1b580b7851556fd8bb15482e726521d7da8f92fa9285"
 metafile = true
 
 [[files]]
