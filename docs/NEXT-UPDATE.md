@@ -4,8 +4,12 @@ Changes committed on master since the last release (**v1.7.0**; notes in the Git
 
 ## Changes
 - **A backtank worn in the Back slot shows on your back (Darin, Dec 1; needs the client update, Strata Tweaks 1.3.2):** it was invisible there; now it is drawn over the chestplate the way a backpack is.
+- **The Abyssal Shelf is full of life (Darin, Dec 1, server-side):** schools of colourful fish, seahorses, crabs, starfish and more now live in the shallows (`abyssal_life.js`), and nothing hostile spawns on the shelf. The air is the danger there.
+- **Every crab for the Ominous Hook lives in the Abyssal Plain (Darin, Dec 1, server-side):** eight on the shelf floor, the Yeti Crab at the Hydrothermal Field's vents. The Karkinos quest says where.
+- **Deep Ones and the Hullbreaker only below 280 m, and fewer Deep Ones (Darin, Dec 1, server-side):** they could spawn near the top of the water over a trench. Deep Ones are also limited per player (3, 2 Knights, 1 Mage).
 
 ## Still to check in play (released untested)
+- **Abyssal Shelf life (Dec 1):** on a test server about 95 animals gather around a player on the shelf within two minutes, every hook crab survives under water and drops its claw, and the tick time was unchanged. Not seen: how it looks and feels in play, several players together, the Bioluminescent Garden and the vents, Deep One numbers in the Trench after the new limits (the rules load; no Trench visit was made).
 - **Diving suit enchantments (Dec 1):** checked with the enchant command only; not tried by hand at an enchanting table or anvil.
 - **Backtank in the Back slot (Dec 1):** tested with server commands only. Not looked at on a client: putting the tank in the slot by hand, the air bar while it is there. The tank is not drawn on the player's back. Seen Dec 1: a player with helmet and chest tank only runs out of breath in 15 s and the tank stays full (the earlier test player was a vampire, and vampires don't drown). Apprentice Codex's Magi-Compressor Gadget (belt) follows the same rule: with the full suit the helmet breathes from it, without the suit it does not. Not seen: lava with the netherite set.
 - **Poké Snack and Poké Rod outside the Kakuto Region (Nov 22):** on a test server a snack in the Overworld did nothing while one in the Pokémon world was eaten with Pokémon around it. Fishing with a Poké Rod was not tried.

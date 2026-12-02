@@ -33,6 +33,57 @@
   },
   {
     "dimension": "strata:abyssal_plain",
+    "mob": [
+      "alexscaves:deep_one",
+      "alexscaves:deep_one_knight",
+      "alexscaves:deep_one_mage"
+    ],
+    "minheight": 289,
+    "when": "position",
+    "result": "deny"
+  },
+  {
+    "dimension": "strata:abyssal_plain",
+    "mob": "alexscaves:deep_one",
+    "mincount": {
+      "amount": 3,
+      "mob": "alexscaves:deep_one",
+      "perplayer": true
+    },
+    "when": "position",
+    "result": "deny"
+  },
+  {
+    "dimension": "strata:abyssal_plain",
+    "mob": "alexscaves:deep_one_knight",
+    "mincount": {
+      "amount": 2,
+      "mob": "alexscaves:deep_one_knight",
+      "perplayer": true
+    },
+    "when": "position",
+    "result": "deny"
+  },
+  {
+    "dimension": "strata:abyssal_plain",
+    "mob": "alexscaves:deep_one_mage",
+    "mincount": {
+      "amount": 1,
+      "mob": "alexscaves:deep_one_mage",
+      "perplayer": true
+    },
+    "when": "position",
+    "result": "deny"
+  },
+  {
+    "dimension": "strata:abyssal_plain",
+    "biome": "strata:abyssal_shelf",
+    "hostile": true,
+    "when": "position",
+    "result": "deny"
+  },
+  {
+    "dimension": "strata:abyssal_plain",
     "mob": "alexscaves:hullbreaker",
     "minheight": 289,
     "when": "position",

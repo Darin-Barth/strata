@@ -154,6 +154,8 @@ q("karkinos", "Karkinos", deps="plain", icon="hybrid_aquatic:karkinos_claw", at=
 
     It doesn't wander about: you call it. Craft an &eOminous Hook&r from the claws of nine different crabs (press &eR&r on it), hold it in your &eoffhand&r and go fishing. Something much bigger than a fish bites.
 
+    All nine crabs live down here. Eight walk the floor of the &bAbyssal Shelf&r, among the kelp. The ninth, the &eYeti Crab&r, lives by the vents of the &bHydrothermal Field&r, which the copper suit can reach.
+
     &6Drops:&r the &eKarkinos Claw&r, and &dAbyssal Pearls&r when it dies in the Abyssal Plain.""")
 
 q("carapace_suit", "Carapace Diving Suit", deps="karkinos", icon="strata_tweaks:carapace_diving_chestplate", at=(15.75, -3.0), tier=4,

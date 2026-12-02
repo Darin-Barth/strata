@@ -402,7 +402,7 @@ hash = "9a13eb8bf41800254e9962d5c37862ecbc1bfaa4dda29cc872793379a844c716"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6b4e38d9cebc52e7087a696ac11fe9b7e6c0c5c23a1b132488419adb067213fc"
+hash = "44aa2d6bbb3a2e93413d34071fec0c507eb02946f12e80c99c6a1aa483687431"
 
 [[files]]
 file = "config/graveyard/graveyard.json5"
@@ -434,7 +434,7 @@ hash = "14ef1c5fbb54ffa00b29f4cd4ba23d7a5d1d2ff4dc8554c24a221ec6259b33d4"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "8fb516f702b2bb74a29f72ecdebdfce738963d60c75a451dcee81cb22bf5e154"
+hash = "20bdd2dbd8efc7d8062378a8ee83082c2e49bce915512adc9110a90427f1db4e"
 
 [[files]]
 file = "config/integrateddynamics-common.toml"
@@ -8226,7 +8226,7 @@ hash = "6f8c4e50b563838b4c790b1603db360b099a90c1f2281d066b975179a4501338"
 
 [[files]]
 file = "kubejs/data/upgrade_aquatic/tags/worldgen/biome/has_spawn/thrasher.json"
-hash = "744b7c279a17a17ee4d9ce565772497b77687015b76bf408ae4bd2519c327a9d"
+hash = "f6240583ab86febfa3d2571ac5586f3ab7d126217d0de2678f992c16dcba7779"
 
 [[files]]
 file = "kubejs/data/vampirism/vampirism/tasks/hunter_lord3.json"
@@ -8267,6 +8267,10 @@ hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 [[files]]
 file = "kubejs/data/whispering_spirits/neoforge/biome_modifier/whispering_spirit_biome_modifier.json"
 hash = "307da1f77f6d4f7aaf3ffccf3548fe57b09a65cd1f61fba6947667d0c4915bab"
+
+[[files]]
+file = "kubejs/server_scripts/abyssal_life.js"
+hash = "3dc9fea4ade8d4c4735d49907996e1353da256690eb13e23747421311020567d"
 
 [[files]]
 file = "kubejs/server_scripts/abyssal_rules.js"

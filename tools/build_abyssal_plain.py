@@ -431,7 +431,7 @@ def main():
     # Ordinary deep-sea animals also live here (they stay in Overworld oceans too).
     write(out, "naturalist/tags/worldgen/biome/has_anglerfish.json", tag(deep, replace=False))
     write(out, "naturalist/tags/worldgen/biome/has_giant_isopod.json", tag(deep, replace=False))
-    write(out, "upgrade_aquatic/tags/worldgen/biome/has_spawn/thrasher.json", tag([c("abyssal_shelf"), c("abyssal_plain")], replace=False))
+    write(out, "upgrade_aquatic/tags/worldgen/biome/has_spawn/thrasher.json", tag([c("abyssal_plain")], replace=False))  # not the shelf: the shallows are friendly (Dec 1)
     # Spawns other mods add to every biome, or to every biome that isn't tagged as an ocean:
     # Aquaculture's freshwater fish filled the whole fish cap, and Quark's and Alex's Mobs' cave
     # mobs took 94% of the monster rolls from the Deep Ones.
