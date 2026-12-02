@@ -54,8 +54,10 @@ both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_t
   Create's four-piece lava set (netherite diving helmet, netherite backtank on the chest, netherite leggings,
   netherite diving boots), which has no chestplate and keeps working. Extendo Grip and Potato Cannon still find a
   tank anywhere. Tested: helmet + chest tank alone did not drain the tank; the netherite set did; the full copper suit
-  drained a tank on the back. Not seen: a player actually drowning in the helmet-only case (the test player lost no
-  air under water even bare, cause not found). Re-check both mixins after a Create update.
+  drained a tank on the back, and a helmet-only player ran out of breath in 15 s with the tank untouched. Any other
+  mod's air source registered with `BacktankUtil.addBacktankSupplier` follows the same rule: Apprentice Codex's
+  Magi-Compressor Gadget (a belt curio) feeds the helmet with the full suit on and not without it (tested). A vampire
+  test player never drowns, so check its faction before a breathing test. Re-check both mixins after a Create update.
   Tested on a test server: the tag accepts the tank, a tank on the back drained about 1 air a second under water with
   the full copper suit, and was not seen by the suit with the leggings off. Not checked: the air bar on the client; the
   tank is not drawn on the player's back. Built with a JDK 25 compiler (`--release 21`), which works as well as 21.
