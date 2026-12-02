@@ -8338,7 +8338,7 @@ hash = "a5d304b03165bc6872823f0a52f7cccf788b1e331134a8d282295b651e8c954c"
 
 [[files]]
 file = "kubejs/server_scripts/strata_elites.js"
-hash = "55865eb4e4e94d64d6df77792408d9ee65aec45a8e0885dde396a3dcae890ef9"
+hash = "2ebe95a0b6b97bc1533f20ea3af38fb91bc948a3eec42a7bbe50e521d02dfc18"
 
 [[files]]
 file = "kubejs/server_scripts/strata_end_eyes.js"

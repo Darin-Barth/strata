@@ -10,6 +10,8 @@ EntityEvents.spawned(event => {
   const entity = event.entity
   if (!entity.isLiving() || entity.isPlayer()) return
   const data = entity.persistentData
+  // Ars Nouveau 5.14 familiars answer `persistentData` with their own data object, which is no NBT tag.
+  if (!data || typeof data.contains !== 'function') return
   if (!data.contains('apoth.boss') && !data.contains('apoth.miniboss')) return
   // Joining again after a chunk reload doesn't roll again.
   if (data.getBoolean('strata_elite_rolled')) return
