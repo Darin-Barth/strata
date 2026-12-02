@@ -8539,12 +8539,12 @@ metafile = true
 
 [[files]]
 file = "mods/alexs-mobs-continued.pw.toml"
-hash = "80a98ab6d27928f4f6f7b08c8881314ad91e56482c42409ff91ff9e63413e90d"
+hash = "9254de358256b53f665c215eaf843a05d8223e42dfc87c7062b5583cadf9b52f"
 metafile = true
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
-hash = "c71a37f05849d41b3b2a883c55afc4d32de7e05beff02b6f94a833be0c59635c"
+hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
 
 [[files]]
@@ -8624,7 +8624,7 @@ metafile = true
 
 [[files]]
 file = "mods/apprentices-codex.pw.toml"
-hash = "b952904696899f46b5bacc192152d1dd4c6aa90529ff176f904df9328082f7fb"
+hash = "126e68f23322aeed50a2309c5641f602c9aa030f1e5712cd2011cd90dc6961e5"
 metafile = true
 
 [[files]]
@@ -8739,12 +8739,12 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "697db24fdc19b34c4d8db80c9d9201b6876d9bb531c3221194021dd51d3b0a34"
+hash = "7e4e9e242c800cf060b2ef978dfceb486bbb83adb8b09586817aa70cd4556b59"
 metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "24a311792aaa843913bc5260f0c88f177bc18650bbe44df95ef39f66111f9ed3"
+hash = "4966d4cfcf5be57282983c771a36d97db78ef7dcf6ab80d144dcd4b85e8dc843"
 metafile = true
 
 [[files]]
@@ -8829,7 +8829,7 @@ metafile = true
 
 [[files]]
 file = "mods/building-wands.pw.toml"
-hash = "a8025adb00d4e4fd5e2143968e49d386840b4fc83c72911615b9ec49ac755f4b"
+hash = "abfc8d6cfa52b9df644470b1d10f56dd85c5eea0d90dcf0b3703d3b1b172a6fb"
 metafile = true
 
 [[files]]
@@ -8904,7 +8904,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon.pw.toml"
-hash = "e224904ec32fc5f5057f3c8b9c935730e13db569b3c5fe29bc02fb2d9fcdc16e"
+hash = "b38cc0b168078560bc7b6ab8c8580561ad1837e2a499f94788a28bf9a1656069"
 metafile = true
 
 [[files]]
@@ -9024,7 +9024,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
-hash = "b31869e9ffe7d5b75e45486e29d6ce06ce24741cb6515294414af9f639f1ce2e"
+hash = "c7a74b21eecae6a234aef6b4e16590be77e8107efe4d6dbabe21d5bdc6055aae"
 metafile = true
 
 [[files]]
@@ -9059,7 +9059,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deep-seas.pw.toml"
-hash = "8fad561d33e25e0c9a02605a39d16d9322f7a37ee057684a4bf97433189b8864"
+hash = "fcfeca2e7c74e87c4a0917e52a777dc2f414127d8a9da6dbe4c516251bbf21f7"
 metafile = true
 
 [[files]]
@@ -9104,7 +9104,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
-hash = "20a4b27332bc8f7cea1f315eaa9ec4127acf4c049fffa19181065a998b89bc82"
+hash = "0b7fe891f79d44ef23f44cf750f02b5f7b04c0627c9c4867816fc5ab702d6e8b"
 metafile = true
 
 [[files]]
@@ -9199,7 +9199,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "de18e6f15a2d9dc9248f15476d50e48e0c4c21271809112b8fa25605b85eefb3"
+hash = "91736d0b5540a7d1041f112d692efaed424c570eaf8ba552f466f8de1d604d2e"
 metafile = true
 
 [[files]]
@@ -9469,7 +9469,7 @@ metafile = true
 
 [[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
-hash = "e28ca01ebfff39e9cb363e69fe2be904bca9ad1fc236fa89c8537441313b77af"
+hash = "02dcf1def071b26ff1d2bb7b702dbdeac2aa781bd2eeb6615e59b5758dcc40a2"
 metafile = true
 
 [[files]]
@@ -9539,7 +9539,7 @@ metafile = true
 
 [[files]]
 file = "mods/grim-and-bleak.pw.toml"
-hash = "e25dcb6b5d4a5e9f21a91904d76cf62571f2038100d5d86abd880a9174d1195c"
+hash = "eb426fc0da8215804b8dac451f30ac267e83b763841151e58ee72f71293bc056"
 metafile = true
 
 [[files]]
@@ -9594,12 +9594,12 @@ metafile = true
 
 [[files]]
 file = "mods/iceandfire-ce.pw.toml"
-hash = "a33b3599e053a490a798288e3c62ae891c3cfd818760f40078567a896b393d43"
+hash = "2ba1a9e22eac0f5b282bacf6374f1224bf071cf6affb2507fc456ade1d39fd6a"
 metafile = true
 
 [[files]]
 file = "mods/idas.pw.toml"
-hash = "08cd5ce66f2a8907b9136926516197d180565baeca2491bf124631824b9936a2"
+hash = "4da4b2f476547bb2750ff60e1ecf81c7e254600235cbbc87c448f96314ef9dd1"
 metafile = true
 
 [[files]]
@@ -9624,7 +9624,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-optimization.pw.toml"
-hash = "e81bd403693559ac7661f2ee2e9a7bdb2c0abc093fe04f844f4e32ab54518177"
+hash = "164e27f5786889088b07dedb2ba7642d11c4b58b10559ab374111ad3846fb65b"
 metafile = true
 
 [[files]]
@@ -9639,7 +9639,7 @@ metafile = true
 
 [[files]]
 file = "mods/in-control.pw.toml"
-hash = "9eab589eed30ec36c5e31efbf79663dd097e781b3d1998faadf01a3ddef1a5dd"
+hash = "dab2cc3387880467ee0e84ead5aff1aa1a0bea203720441ea8923bd92194c248"
 metafile = true
 
 [[files]]
@@ -9654,7 +9654,7 @@ metafile = true
 
 [[files]]
 file = "mods/integrated-api.pw.toml"
-hash = "7b3c2b5c71cf8e952fe903e3039e8224718b50ad63cd32b63b8eca6c2f7b2c26"
+hash = "ccad100bb4dc3ad2373bc849fea5478a01eb1a0e326af5f4e2311f318a8416f3"
 metafile = true
 
 [[files]]
@@ -9674,17 +9674,17 @@ metafile = true
 
 [[files]]
 file = "mods/integrated-seven-seas.pw.toml"
-hash = "941d610ca4d7e8709e863af0ac39bf0ae6bb357b17c602f4ade288d4fa230836"
+hash = "332d3b087907ce7a466e9a0d8fadc22ff5b56d7673ff4084628190ca98ac31d3"
 metafile = true
 
 [[files]]
 file = "mods/integrated-stronghold.pw.toml"
-hash = "ce5103ee856c8d2523b40f0a3660611151d22dc857ae0456b0bbb5365fbc8ce0"
+hash = "ab2eb314c74104e98c12f03aee3018d0ce585c0930a472565a8a8985373561d8"
 metafile = true
 
 [[files]]
 file = "mods/integrated-villages.pw.toml"
-hash = "c762da6b62879bbce50f1cfac2425312c1317a101ea90308238d43cab910ad60"
+hash = "fbd9581dcb1b20da5136917e64b84fb6127060ff67e15052ca961d04eec8feff"
 metafile = true
 
 [[files]]
@@ -9779,7 +9779,7 @@ metafile = true
 
 [[files]]
 file = "mods/kubejs.pw.toml"
-hash = "99c9c4e23d0556426533f78d22c17d522d318f68b7049547836310c155ddf3be"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]
@@ -9964,7 +9964,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "5e9828b16c25524802e4421d8267f54d53b6dabec95429db0830d262ea83e254"
+hash = "7573a23ab2078d12b2cd8e3a094d5295452e110c99fe055ed774593e0dc94175"
 metafile = true
 
 [[files]]
@@ -10209,7 +10209,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "0a2446bb53d2379ff42eee9ea90a640c40196d9e3a6e8f0ec65db5569e2538e2"
+hash = "572f4f99d9be993d7608be1563c09a73cb4901795e7d1f5fd4250931f33f09e9"
 metafile = true
 
 [[files]]
@@ -10234,7 +10234,7 @@ metafile = true
 
 [[files]]
 file = "mods/redomesticate.pw.toml"
-hash = "53a46704510f6f2301fa1bd88acfc68859c312ff57ae335c566c24028b0e9dc3"
+hash = "1d89c55f94b64406b4f33efdd66d538f071bfdd3f25fa9d0270689c54a5d6ca8"
 metafile = true
 
 [[files]]
@@ -10244,12 +10244,12 @@ metafile = true
 
 [[files]]
 file = "mods/relics-mod.pw.toml"
-hash = "86d18119e81e7c53e9967b12a311ac2871d00c9efc5c5099d50c2c8668c523fe"
+hash = "bc090bb0db1746a8c4bc23d6974bda141191d86ec4994e30da899b2a6916046d"
 metafile = true
 
 [[files]]
 file = "mods/reliquified-artifacts.pw.toml"
-hash = "ca5704ab508a6d6717d5e65982ae547ce7b9bfaacf853321e218750b007eb830"
+hash = "6d99f6530f435bd5ba293d63c5968068fc69b32fe0120325cd6c15c233d83c12"
 metafile = true
 
 [[files]]
@@ -10289,7 +10289,7 @@ metafile = true
 
 [[files]]
 file = "mods/sanity-renewed.pw.toml"
-hash = "27cf0a25731d590970de0e9960080f43b6b04bc038881a6ea945d07afd2cbb11"
+hash = "df4f7aee9c2ed1e9ac3fcc50539b8571071b348e25964b1f935cf95b5370090a"
 metafile = true
 
 [[files]]
@@ -10324,7 +10324,7 @@ metafile = true
 
 [[files]]
 file = "mods/shoulder-surfing-reloaded.pw.toml"
-hash = "18e9be2c89b3f175926605c757b8a111419546693c95118369bd0f666f15d37c"
+hash = "d28938ed62b7391c74f862941d5379954c50e3c0a1d11d29921a4a3354323c31"
 metafile = true
 
 [[files]]
@@ -10423,7 +10423,7 @@ hash = "6e611263b56028156639aee3f787136d5a087d1368bbc48b95c3ec81ad13f44c"
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
-hash = "40ff51a9c9d65fec2ed708deecd581f04699b79c8e56334ec5146515cd6b6d61"
+hash = "a3d27767170661e6319973d8814f86cfc37bf41b8a7afa71cce6c908b52b0298"
 metafile = true
 
 [[files]]
@@ -10493,7 +10493,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-graveyard-fabric.pw.toml"
-hash = "a24b1414075e50a0349e79aae6558e2f05fc6bdf0abfecf275a5a7b557a53881"
+hash = "7769621d3099a06c583dac8b907fde6c3daaef5cc0e7cf8cf18bfb95f8a35870"
 metafile = true
 
 [[files]]
@@ -10503,7 +10503,7 @@ metafile = true
 
 [[files]]
 file = "mods/theurgy.pw.toml"
-hash = "4b6ae4b6cd294beba0b07c3d1d0468fb9cca375b97461a5246e98abbe0816ef1"
+hash = "c490234ee6c173eed7d512261ac272620b8b5bc96984ec990fe5394065a0ab55"
 metafile = true
 
 [[files]]
@@ -10628,7 +10628,7 @@ metafile = true
 
 [[files]]
 file = "mods/waystones.pw.toml"
-hash = "7d5eb386bd1b9f1d88661bb267b0193a558bf48b1df516505b8be95f457f331f"
+hash = "e6eda51216a0d47a4d261640ce469b25d92b252fb340ebec8433d32a6e045b16"
 metafile = true
 
 [[files]]
@@ -10748,7 +10748,7 @@ metafile = true
 
 [[files]]
 file = "mods/zeta.pw.toml"
-hash = "47628c14ca8065322b310d967b44f596a8375acd52a7139ac0fb99fff31d155b"
+hash = "af4e03187cc322c5942eaf8436141f2f5cfbd1e920a6dfc28ec9f51406c3685d"
 metafile = true
 
 [[files]]

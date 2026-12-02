@@ -1,16 +1,16 @@
 name = "Integrated Stronghold"
-filename = "integrated_stronghold-1.1.4+1.21.1-neoforge.jar"
+filename = "integrated_stronghold-1.2.0+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/KUJdfPQz/versions/GkHH2Wqj/integrated_stronghold-1.1.4%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/KUJdfPQz/versions/DGgZTbjy/integrated_stronghold-1.2.0%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "e6101af3cf1eb58232ad30a9f9b936ebe728cbef681653b298edad696952d008e9a8ade03a23a9b6dab3d15e8903430aebca1b0eafa7c13d9da060e1952c6e64"
+hash = "5444905dbe630ec34271d4eb8bccf9012ab0b892aafae7d5d6ccbc3a44980135a49e7e33b939efce1f8fffab4ea4ed09797e894a33c8e51bb886dbe7f0d31957"
 
 [update]
 [update.modrinth]
 mod-id = "KUJdfPQz"
-version = "GkHH2Wqj"
+version = "DGgZTbjy"
 [update.curseforge]
-file-id = 7802495
+file-id = 9804405
 project-id = 815548
