@@ -3,7 +3,7 @@
 Changes committed on master since the last release (**v1.7.0**; notes in the GitHub release) that haven't been released yet. Policy: changes ship together in one update (merge to `master` + new `.mrpack` release + server restart); only a critical hotfix goes out on its own. Queued work can be backed up to the GitHub branch `next-update` (`git push origin master:refs/heads/next-update`); the server only follows `master`.
 
 ## Changes
-Nothing queued yet.
+- **A backtank worn in the Back slot shows on your back (Darin, Dec 1; needs the client update, Strata Tweaks 1.3.2):** it was invisible there; now it is drawn over the chestplate the way a backpack is.
 
 ## Still to check in play (released untested)
 - **Diving suit enchantments (Dec 1):** checked with the enchant command only; not tried by hand at an enchanting table or anvil.

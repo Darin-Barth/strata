@@ -247,6 +247,13 @@ public final class DivingSuit {
         return id.getNamespace().equals("create") && id.getPath().equals(createPath);
     }
 
+    /** The first backtank worn in a Curios slot, or an empty stack (also read by the client to draw it). */
+    public static ItemStack wornOnBack(LivingEntity entity) {
+        List<ItemStack> tanks = new ArrayList<>(1);
+        addWornOnBack(entity, tanks);
+        return tanks.isEmpty() ? ItemStack.EMPTY : tanks.get(0);
+    }
+
     private static Method curiosInventory, equippedCurios;
     private static boolean curiosMissing;
 
@@ -254,7 +261,7 @@ public final class DivingSuit {
      * Backtanks in a Curios slot (the tag curios:back lets them into the Back slot), so the chest slot is free for
      * the suit's chestplate. Curios is not on this mod's class path, hence the reflection.
      */
-    private static void addWornOnBack(Player player, List<ItemStack> tanks) {
+    private static void addWornOnBack(LivingEntity player, List<ItemStack> tanks) {
         if (curiosMissing) return;
         try {
             if (curiosInventory == null) {

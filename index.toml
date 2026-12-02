@@ -10418,8 +10418,8 @@ hash = "ab2c89f6522d1d30ccec20d200e9a19418979edd8b19efa24b31f0464959e47b"
 metafile = true
 
 [[files]]
-file = "mods/strata-tweaks-1.3.1.jar"
-hash = "16e3ded92e34934efc746be487ab83908af8af4d2c9392400b307a509969a038"
+file = "mods/strata-tweaks-1.3.2.jar"
+hash = "6e611263b56028156639aee3f787136d5a087d1368bbc48b95c3ec81ad13f44c"
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
