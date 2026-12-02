@@ -1,16 +1,16 @@
 name = "PneumaticCraft: Repressurized"
-filename = "pneumaticcraft-repressurized-8.2.23+mc1.21.1.jar"
+filename = "pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ncAcdgk7/versions/TNzeuLH3/pneumaticcraft-repressurized-8.2.23%2Bmc1.21.1.jar"
-hash-format = "sha512"
-hash = "1863243c4e76ecdef60c541e332808df48f50e01d7f75f5b1bd52e38f086925aa715a199775cf885746e3869cfc78ee5ac463fd33a1ac55cccab5394d19e2bfa"
+hash-format = "sha1"
+hash = "bced402c1224d948554b1e8fcca2aa002c00864f"
+mode = "metadata:curseforge"
 
 [update]
+[update.curseforge]
+file-id = 9363728
+project-id = 281849
 [update.modrinth]
 mod-id = "ncAcdgk7"
 version = "TNzeuLH3"
-[update.curseforge]
-file-id = 8519226
-project-id = 281849

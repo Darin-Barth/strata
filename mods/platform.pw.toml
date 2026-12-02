@@ -1,16 +1,16 @@
 name = "Platform"
-filename = "Platform-neoforge-1.21.1-1.4.1.jar"
+filename = "Platform-neoforge-1.21.1-1.4.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/i6fiqm5y/versions/QHFLNdoG/Platform-neoforge-1.21.1-1.4.1.jar"
-hash-format = "sha512"
-hash = "a8de25431aa28cbbbef58b648d0275d880bbd326dfef9c9747e3a2a1fc277bedabfa858fa3640ac0f43d4870a2946bab20c1c3108a463ac953ad8becd36adfb9"
+hash-format = "sha1"
+hash = "38947983b65b08bffdcbbc347949a7bc5c6426e1"
+mode = "metadata:curseforge"
 
 [update]
+[update.curseforge]
+file-id = 9318519
+project-id = 997634
 [update.modrinth]
 mod-id = "i6fiqm5y"
-version = "QHFLNdoG"
-[update.curseforge]
-file-id = 9295857
-project-id = 997634
+version = "rh4p4ixM"

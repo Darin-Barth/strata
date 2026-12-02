@@ -1,16 +1,16 @@
 name = "Vanilla Backport"
-filename = "VanillaBackport-neoforge-1.21.1-1.2.1.jar"
+filename = "VanillaBackport-neoforge-1.21.1-1.2.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6xwxDTgf/versions/PvX474Ov/VanillaBackport-neoforge-1.21.1-1.2.1.jar"
-hash-format = "sha512"
-hash = "4056b724cfb6fdb5da084ca5453e81c9b903e7dad172f4041bf76eb5bc21c2ca7d42ad89b0d00abb19e7bd33cd40a18f36f854ec30a94d9de327d01055f0a4c5"
+hash-format = "sha1"
+hash = "12871e5330f8b33df7740a975047fc9a584d0387"
+mode = "metadata:curseforge"
 
 [update]
+[update.curseforge]
+file-id = 9318571
+project-id = 417430
 [update.modrinth]
 mod-id = "6xwxDTgf"
-version = "PvX474Ov"
-[update.curseforge]
-file-id = 9295989
-project-id = 417430
+version = "mGS7BxD4"

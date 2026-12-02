@@ -1,16 +1,16 @@
 name = "Complementary Shaders - Reimagined"
-filename = "ComplementaryReimagined_r5.9.3.zip"
+filename = "ComplementaryReimagined_r5.10.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip"
-hash-format = "sha512"
-hash = "45304b1d7862afdb2177b7e6226fc9c6737911d17a4ad46cc9c519ca4deb935f05072cd337cd8b19a15bb8062b57b54eceec7bdee4cd572d94858e2946d37d85"
+hash-format = "sha1"
+hash = "ce5f303920c12f858c6b4c27a521fe7a1ba70aea"
+mode = "metadata:curseforge"
 
 [update]
+[update.curseforge]
+file-id = 9687811
+project-id = 627557
 [update.modrinth]
 mod-id = "HVnmMxH1"
 version = "Bqen1mJX"
-[update.curseforge]
-file-id = 8884654
-project-id = 627557

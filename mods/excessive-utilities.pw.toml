@@ -1,16 +1,16 @@
 name = "Excessive Utilities"
-filename = "excessive-utilities-1.21.1-1.11.0-build.69.jar"
+filename = "excessive-utilities-1.21.1-1.12.0-build.77.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/zI2FlF4Q/versions/eCzEtY1x/excessive-utilities-1.21.1-1.11.0-build.69.jar"
+url = "https://cdn.modrinth.com/data/zI2FlF4Q/versions/bekfrB2h/excessive-utilities-1.21.1-1.12.0-build.77.jar"
 hash-format = "sha512"
-hash = "4f3811588428c536cbec8c8f2e1afb0cf9ad8a67073aad983ee447e49dd3b3eedadd6a3564d4044f41acd50812942da28cb1139c639fa64a24fbbf2e84259673"
+hash = "cf07e581d80bd788f7aa8ea02de4a287d64ec3ea95ad102978b095f31014675be071daee45aaac9dd4e140a3cf97a0a2f58294bdf5e0f8ad889c547fd5f76047"
 
 [update]
-[update.modrinth]
-mod-id = "zI2FlF4Q"
-version = "eCzEtY1x"
 [update.curseforge]
 file-id = 9236319
 project-id = 1482270
+[update.modrinth]
+mod-id = "zI2FlF4Q"
+version = "bekfrB2h"
