@@ -59,6 +59,12 @@ both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_t
   Tested on a test server: the tag accepts the tank, a tank on the back drained about 1 air a second under water with
   the full copper suit, and was not seen by the suit with the leggings off. Not checked: the air bar on the client; the
   tank is not drawn on the player's back. Built with a JDK 25 compiler (`--release 21`), which works as well as 21.
+- **Deep Seas' chestplate and leggings take armor enchantments (1.3.1, Dec 1).** Deep Seas ships no item tags, so its
+  Diving Chestplate and Diving Leggings were in no `minecraft:*_armor` tag and only enchantments that accept any item
+  (Soulbound) went on. They are now in `minecraft:chest_armor` and `minecraft:leg_armor` (this mod's tag files,
+  `required: false`). Tested with `/enchant` on a test server: Protection, Unbreaking, Mending and Thorns go on both,
+  and on all eight Carapace and Abyssal pieces (plus Respiration, Swift Sneak and Depth Strider on the matching
+  pieces); enchanting-table value 9 for Deep Seas' two, 12 for ours. Drop the two entries if Deep Seas adds the tags.
 - **Wild Pokémon only in the Pokémon world (1.3.1, Nov 22).** Cobblemon 1.8.2 reads its `worldSpawningBlocklist` in the
   per-player spawner only (`ServerPlayerMixin`). A Poké Snack block (`PokeSnackBlockEntity.randomTick` / `attemptSpawn`)
   and a Poké Rod (`PokeRodFishingBobberEntity.getPokemonSpawnChance`) run their own spawners. `CobblemonSnackMixin`
