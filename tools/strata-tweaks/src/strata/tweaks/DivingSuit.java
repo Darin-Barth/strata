@@ -225,6 +225,28 @@ public final class DivingSuit {
         return tanks;
     }
 
+    /**
+     * Whether a diving helmet may draw air from a backtank at all (Darin, Dec 1: only with everything on). That is
+     * a full suit, or Create's own four-piece lava set: netherite diving helmet, a netherite backtank in the chest
+     * slot, netherite leggings and netherite diving boots (there is no netherite diving chestplate, so that set
+     * keeps its tank on the chest). A copper helmet with just a tank no longer breathes. Mobs are not affected.
+     */
+    public static boolean mayBreatheFromTank(LivingEntity entity) {
+        if (!(entity instanceof Player player) || tier(player) >= 1) return true;
+        ItemStack chest = player.getItemBySlot(EquipmentSlot.CHEST);
+        ResourceLocation tank = BuiltInRegistries.ITEM.getKey(chest.getItem());
+        return isItem(player.getItemBySlot(EquipmentSlot.HEAD), "netherite_diving_helmet")
+                && isItem(player.getItemBySlot(EquipmentSlot.FEET), "netherite_diving_boots")
+                && chest.is(AIR_SOURCES) && tank.getPath().endsWith("netherite_backtank")
+                && player.getItemBySlot(EquipmentSlot.LEGS).getItem() instanceof ArmorItem legs
+                && legs.getMaterial().is(net.minecraft.world.item.ArmorMaterials.NETHERITE);
+    }
+
+    private static boolean isItem(ItemStack stack, String createPath) {
+        ResourceLocation id = BuiltInRegistries.ITEM.getKey(stack.getItem());
+        return id.getNamespace().equals("create") && id.getPath().equals(createPath);
+    }
+
     private static Method curiosInventory, equippedCurios;
     private static boolean curiosMissing;
 

@@ -48,7 +48,14 @@ both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_t
   (`#create:pressurized_air_sources`) into the Curios Back slot, and `DivingSuit.carriedBacktanks` also returns tanks
   worn in a Curios slot (through reflection: Curios is not on the class path), so the chest slot is free for the suit's
   chestplate. A carried or back-worn tank now gives air only with the full suit on (all four pieces; before, the
-  chestplate alone was enough). Create's own way, a tank in the chest slot with just a diving helmet, is unchanged.
+  chestplate alone was enough). A diving helmet with just a tank in the chest slot no longer breathes either
+  (`BacktankBreatheMixin` redirects the helmet's own `getAllWithAir` lookup in `DivingHelmetItem.breatheUnderwater`
+  through `DivingSuit.mayBreatheFromTank`; `BacktankOverlayMixin` hides the air bar to match). The one exception is
+  Create's four-piece lava set (netherite diving helmet, netherite backtank on the chest, netherite leggings,
+  netherite diving boots), which has no chestplate and keeps working. Extendo Grip and Potato Cannon still find a
+  tank anywhere. Tested: helmet + chest tank alone did not drain the tank; the netherite set did; the full copper suit
+  drained a tank on the back. Not seen: a player actually drowning in the helmet-only case (the test player lost no
+  air under water even bare, cause not found). Re-check both mixins after a Create update.
   Tested on a test server: the tag accepts the tank, a tank on the back drained about 1 air a second under water with
   the full copper suit, and was not seen by the suit with the leggings off. Not checked: the air bar on the client; the
   tank is not drawn on the player's back. Built with a JDK 25 compiler (`--release 21`), which works as well as 21.
