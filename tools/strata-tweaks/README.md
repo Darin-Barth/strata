@@ -73,6 +73,10 @@ both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_t
   in `strata:abyssal_plain` (config `abyssalItemsSink`, read on both sides): items sink at up to 0.12 blocks a tick
   instead of rising to the ceiling. Tested: a stack dropped at Y 495 came to rest on the floor; one dropped in an
   Overworld tank still floated.
+- **Depth line clear of the money box (1.3.3, Dec 2).** Deep Seas draws its depth line ("262 m / 280 m", near a suit's
+  limit) in the bottom right corner at the height of CobbleDollars' money box, and the two ran together.
+  `DiverHudMixin` (client) raises the line 16 pixels so it sits above the box. Seen on a Mac test client. Re-check
+  after a Deep Seas update.
 - **A backtank on the back is drawn (1.3.2, Dec 1).** Create's `BacktankArmorLayer` only draws a tank found in the chest
   slot (`BacktankItem.getWornBy`). `BacktankLayerMixin` (client) falls back to the tank in a Curios slot
   (`DivingSuit.wornOnBack`), so it shows on the player's back over the chestplate, like a backpack does. Seen on a Mac

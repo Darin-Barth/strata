@@ -20,7 +20,7 @@ public final class Plugin implements IMixinConfigPlugin {
         if (mixinClassName.contains(".ElytraSlot")) return loaded("elytraslot") && loaded("deeperdarker");
         if (mixinClassName.endsWith(".WhisperingSpiritsMixin")) return loaded("whispering_spirits");
         if (mixinClassName.endsWith(".ShoulderSurfingPickMixin")) return loaded("shouldersurfing");
-        if (mixinClassName.endsWith(".DiverPressureMixin") || mixinClassName.endsWith(".DeepSeasBacktanksMixin")) return loaded("create_submarine");
+        if (mixinClassName.endsWith(".DiverPressureMixin") || mixinClassName.endsWith(".DeepSeasBacktanksMixin") || mixinClassName.endsWith(".DiverHudMixin")) return loaded("create_submarine");
         if (mixinClassName.contains(".Backtank") || mixinClassName.endsWith(".DivingBootsMixin")) return loaded("create");
         if (mixinClassName.endsWith(".LootPetMessageMixin")) return loaded("inventorypets");
         if (mixinClassName.endsWith(".IntegratedDynamicsTeleportMixin")) return loaded("integrateddynamics");

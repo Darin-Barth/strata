@@ -9,6 +9,6 @@
              "BacktankUtilMixin", "BacktankBlockEntityMixin", "BacktankBreatheMixin", "LootPetMessageMixin", "IntegratedDynamicsTeleportMixin", "WaystoneWaypointMixin", "RepairTalismanMixin", "ToolBreakMixin", "VampireInfectMixin",
              "ObsessedHollowMixin", "ObsessedSleepMixin", "ObsessedBreakMixin", "ObsessedAbductMixin",
              "CobblemonSnackMixin", "CobblemonFishingMixin", "DivingBootsMixin", "ItemEntitySinkMixin"],
-  "client": ["FogRendererMixin", "NightVisionMixin", "ShoulderSurfingPickMixin", "BacktankRendererMixin", "BacktankOverlayMixin", "BacktankLayerMixin", "ClientExtensionsMixin", "DarknessBlendMixin"],
+  "client": ["FogRendererMixin", "NightVisionMixin", "ShoulderSurfingPickMixin", "BacktankRendererMixin", "BacktankOverlayMixin", "BacktankLayerMixin", "ClientExtensionsMixin", "DarknessBlendMixin", "DiverHudMixin"],
   "injectors": {"defaultRequire": 1}
 }
