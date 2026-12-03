@@ -11,3 +11,6 @@ hash = "b2415242a697a1473bec056088d7c1f7a0f789961003bbea14d11c7775dcad0b7bedc544
 [update.modrinth]
 mod-id = "nmoqTijg"
 version = "rgBL8ySN"
+[update.curseforge]
+file-id = 9893448
+project-id = 618298

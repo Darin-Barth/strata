@@ -222,7 +222,7 @@ hash = "1a9c89005759238032eb29c3fadd4fa307a68a471e450f12d16b39766806d788"
 
 [[files]]
 file = "config/fancymenu/customization/strata_title_screen.txt"
-hash = "1f65cd2b5c981227668c6dcb579ad1808faf53c2c95964d61cb2aaf643449574"
+hash = "747fe36a92b9c53a0e8f702fe39fadbb3b16c71477b4c9199c161d7ff7144bc6"
 
 [[files]]
 file = "config/fancymenu/customization/strata_world_loading.txt"
@@ -9301,7 +9301,7 @@ metafile = true
 
 [[files]]
 file = "mods/cyclops-core.pw.toml"
-hash = "60cf7fde58bfdc2cefdad07683c17373dfcbd12dc6860211a6e63b2a8e71c848"
+hash = "8ed47a4f4610cc9395fbf007469a30557df53e30ab1161d837ecb53a5f6d8846"
 metafile = true
 
 [[files]]
@@ -9761,7 +9761,7 @@ metafile = true
 
 [[files]]
 file = "mods/integrated-dynamics.pw.toml"
-hash = "64fd9effa2b9d96a572b26773901c401fe5afebb2b5087ebf325c2f51fbc0b2e"
+hash = "dba12edf85f71a652c2f07f220962fbc0859ca73ab5ef06feb3da4804496833a"
 metafile = true
 
 [[files]]
@@ -9871,7 +9871,7 @@ metafile = true
 
 [[files]]
 file = "mods/kubejs.pw.toml"
-hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+hash = "76d258283ccb05d53324cf773fb8c4db653abf833013ae50ec1b758b1089c7f6"
 metafile = true
 
 [[files]]
@@ -10476,17 +10476,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "8062a4b543571ca0ea341ca25b8e65da3ee447a125316ba8398e9539d41f578e"
+hash = "e26c854cc56b80f58108a8d7d6eae8b9aba083903cd42e3f2a73afcb65ed29aa"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "c3f830995508e4d3c6603c8a2eebe65c1578f5fa8b70856f7b6f436a8b68bb3a"
+hash = "4a5d8ab4bf9f9fcae358a3732eca65dd0f9b22be8954468a7d3d37d4410d2794"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "9c6bae172957853bb0dbb94e45ddb1012f1571fe03581bce91bbdf6631414c19"
+hash = "d2205244961dbdfb77fbf16fd8ad9bf91ffb1808ac7d1f57b4a820c87619de77"
 metafile = true
 
 [[files]]
@@ -10645,7 +10645,7 @@ metafile = true
 
 [[files]]
 file = "mods/twilight-delight.pw.toml"
-hash = "1260d7365988c968f614711ac0fcb737ac5460c5074c8b8a1c731617863a07f6"
+hash = "beae42a58eb5355814fe66195fca75568cc3e221c700b80c44c38b03d0f20c2c"
 metafile = true
 
 [[files]]
@@ -10845,7 +10845,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "742f4b07528ec106652d911587cc261a8f1a9d9c1fb1fa378058185a5f2f9ca9"
+hash = "68d6709cd6ac78e1a0339d08fb54af423cdc6b5a9b2fb3f3b78e878acd9069e7"
 metafile = true
 
 [[files]]
@@ -10855,7 +10855,7 @@ preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "5c17de8161b06a10dbd8e59645e7d7edfc583054009b5a787086d5f4fb1a77f1"
+hash = "253ff24b6433e53deda75311fda36aab12795bc8e780b4ff1ce1e784ba50054d"
 metafile = true
 
 [[files]]
