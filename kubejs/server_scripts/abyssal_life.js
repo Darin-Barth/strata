@@ -43,13 +43,15 @@ const abyssalLifePlainFloor = [['hybrid_aquatic:spider_crab', 10, 1, 1]]
 
 // Per biome: [swimmers, how many near a player, floor animals, how many near a player]
 const abyssalLifeBiomes = {
-  'strata:abyssal_shelf': [abyssalLifeFish, 70, abyssalLifeShelfFloor, 20],
+  'strata:abyssal_shelf': [abyssalLifeFish, 100, abyssalLifeShelfFloor, 24],
   'strata:bioluminescent_garden': [abyssalLifeGardenFish, 30, null, 0],
   'strata:hydrothermal_field': [null, 0, abyssalLifeVentFloor, 4],
   'strata:abyssal_plain': [null, 0, abyssalLifePlainFloor, 2],
 }
-const abyssalLifeNear = 44      // counted within this many blocks of the player
-const abyssalLifeFar = 110      // removed beyond this from every player
+// Counted close and spawned close: the kelp is dense, and with 70 fish spread over 44 blocks only three or four
+// were in sight at a time (screenshots, Dec 2).
+const abyssalLifeNear = 36      // counted within this many blocks of the player
+const abyssalLifeFar = 80       // removed beyond this from every player
 
 const abyssalLifePick = list => {
   let total = 0
@@ -76,7 +78,7 @@ const abyssalLifeFloor = (level, x, z, top) => {
 }
 const abyssalLifeSpawn = (player, entry, onFloor) => {
   const level = player.level
-  const angle = Math.random() * Math.PI * 2, dist = 8 + Math.random() * 22
+  const angle = Math.random() * Math.PI * 2, dist = 6 + Math.random() * 18
   const x = Math.floor(player.x + Math.cos(angle) * dist), z = Math.floor(player.z + Math.sin(angle) * dist)
   const floor = abyssalLifeFloor(level, x, z, Math.floor(player.y) + 10)
   if (floor === null) return 0
@@ -142,6 +144,35 @@ ServerEvents.tick(event => {
         if (dx * dx + dz * dz < abyssalLifeFar * abyssalLifeFar) near = true
       })
       if (!near && !e.hasCustomName()) e.discard()
+    })
+  })
+})
+
+// Deep Ones and the Hullbreaker belong below 280 m. The spawn rules (config/incontrol/spawn.json) only decide
+// where they appear: left alone they drift up the Trench's water column and out over the vents and the Garden
+// (five Deep Ones between 208 and 283 m beside a Trench, Dec 2). Every 2 s, one that is above the line and not
+// chasing anything is steered back down; one that has strayed more than 30 blocks above it is removed, unless a
+// player is close enough to watch. One that is hunting a player is left alone: follow it up and it follows you.
+const abyssalDeepLine = 288        // Y of 280 m
+const abyssalDeepStray = 318       // removed above this
+const abyssalDeepKinds = { 'alexscaves:deep_one': true, 'alexscaves:deep_one_knight': true, 'alexscaves:deep_one_mage': true, 'alexscaves:hullbreaker': true }
+ServerEvents.tick(event => {
+  const server = event.server
+  if (server.tickCount % 40 !== 7) return
+  server.allLevels.forEach(level => {
+    if (String(level.dimension) !== abyssalLifeDim) return
+    const players = level.players
+    if (players.isEmpty()) return
+    level.getEntities().forEach(e => {
+      if (!abyssalDeepKinds[String(e.type)] || e.y <= abyssalDeepLine) return
+      if (typeof e.getTarget !== 'function' || e.getTarget() !== null || e.hasCustomName()) return
+      let watched = false
+      players.forEach(p => {
+        let dx = e.x - p.x, dy = e.y - p.y, dz = e.z - p.z
+        if (dx * dx + dy * dy + dz * dz < 32 * 32) watched = true
+      })
+      if (e.y > abyssalDeepStray && !watched) { e.discard(); return }
+      try { e.getNavigation().moveTo(e.x, abyssalDeepLine - 30, e.z, 1.3) } catch (err) {}
     })
   })
 })

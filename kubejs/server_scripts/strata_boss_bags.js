@@ -148,6 +148,38 @@ EntityEvents.drops(event => {
   event.cancel()
 })
 
+// Bosses that hand out their own loot and never reach the drops event above. Alex's Caves' Hullbreaker rolls
+// its table into a private list when it dies and scatters it during the death animation, so its loot lay loose
+// (found Dec 2: in the Trench that is the floor, far below what a Carapace diver can reach). For these every
+// fighter gets a fresh roll in a bag at the moment of death, and the boss's own table is emptied before the
+// mod reads it.
+const bossBagSelfDropping = { 'alexscaves:hullbreaker': true }
+EntityEvents.death(event => {
+  const boss = event.entity
+  if (!bossBagSelfDropping[String(boss.type)]) return
+  const key = String(boss.uuid)
+  const hits = bossBagFighters[key]
+  delete bossBagFighters[key]
+  if (!hits) return
+  const now = Date.now()
+  const fighters = []
+  boss.level.server.players.forEach(player => {
+    let last = hits[String(player.uuid)]
+    if (last && now - last <= bossBagWindowMs) fighters.push(player)
+  })
+  if (fighters.length === 0) return
+  let given = 0
+  fighters.forEach(player => {
+    try {
+      bossBagGive(player, boss, bossBagRoll(boss, player, event.source))
+      given++
+    } catch (e) {
+      console.error(`strata_boss_bags: rolling ${boss.type} loot for ${player.username} failed: ${e}`)
+    }
+  })
+  if (given > 0) boss.mergeNbt({ DeathLootTable: 'minecraft:empty' })
+})
+
 // Opening: the bag's items go into the inventory (anything that doesn't fit drops at your feet).
 function bossBagOpen(player, bag) {
   const contents = bag.get(bossBagComponents.CONTAINER)

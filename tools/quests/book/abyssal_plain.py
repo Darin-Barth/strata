@@ -152,7 +152,7 @@ q("karkinos", "Karkinos", deps="plain", icon="hybrid_aquatic:karkinos_claw", at=
   tasks=[item("hybrid_aquatic:ominous_hook"), kill("hybrid_aquatic:karkinos")], desc="""
     &cKarkinos&r is a giant crab and the first big hunt of the deep.
 
-    It doesn't wander about: you call it. Craft an &eOminous Hook&r from the claws of nine different crabs (press &eR&r on it), hold it in your &eoffhand&r and go fishing. Something much bigger than a fish bites.
+    It doesn't wander about: you call it. Craft an &eOminous Hook&r from the claws of nine different crabs (press &eR&r on it), take it in your hand under water and &euse&r it. A few seconds later something heavy climbs out of the sea floor. The hook is not used up, and it rests for a minute between calls.
 
     All nine crabs live down here. Eight walk the floor of the &bAbyssal Shelf&r, among the kelp. The ninth, the &eYeti Crab&r, lives by the vents of the &bHydrothermal Field&r, which the copper suit can reach.
 

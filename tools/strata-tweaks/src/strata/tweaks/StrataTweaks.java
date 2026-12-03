@@ -49,6 +49,10 @@ public final class StrataTweaks {
             .comment("Chance that a vampire mob's bite infects the player with Sanguinare Vampiris. The mod infects on",
                     "every bite (1.0). A vampire player infecting someone on purpose is not affected.")
             .defineInRange("vampireBiteInfectChance", 0.15, 0.0, 1.0);
+    public static final ModConfigSpec.BooleanValue ABYSSAL_ITEMS_SINK = BUILDER
+            .comment("In the Abyssal Plain, dropped items sink to the sea floor instead of floating up to the ceiling.",
+                    "Clients read their own copy of this file, so keep it the same on both sides.")
+            .define("abyssalItemsSink", true);
     public static final ModConfigSpec SPEC = BUILDER.build();
 
     public StrataTweaks(IEventBus modBus, ModContainer container) {
@@ -68,6 +72,9 @@ public final class StrataTweaks {
         modBus.addListener(Broadcast::registerPayloads);
         NeoForge.EVENT_BUS.addListener(Broadcast::registerCommands);
         if (FMLEnvironment.dist.isClient()) strata.tweaks.client.BroadcastClient.init(modBus);
+        modBus.addListener(DivingBoots::registerPayloads);
+        NeoForge.EVENT_BUS.addListener(DivingBoots::onLogin);
+        if (FMLEnvironment.dist.isClient()) strata.tweaks.client.DivingBootsClient.init(modBus);
         NeoForge.EVENT_BUS.addListener(AbyssalAir::onPlayerTick);
         NeoForge.EVENT_BUS.addListener(DivingSuit::onIncomingDamage);
         NeoForge.EVENT_BUS.addListener(DivingSuit::onChangedDimension);
@@ -91,6 +98,10 @@ public final class StrataTweaks {
 
     public static boolean abyssalDiffusersPushWater() {
         return !SPEC.isLoaded() || ABYSSAL_DIFFUSERS_PUSH_WATER.getAsBoolean();
+    }
+
+    public static boolean abyssalItemsSink() {
+        return !SPEC.isLoaded() || ABYSSAL_ITEMS_SINK.getAsBoolean();
     }
 
     public static int suitDepthCarapace() {

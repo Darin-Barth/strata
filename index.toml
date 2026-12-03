@@ -170,7 +170,7 @@ hash = "eeb62a67af3e14fe99e4a05d80d77f3019ecd693c680e7def7f34fcce87d2db9"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "4c40086c10b2ba77796d24f6ae77ef1f4f0fb940e02dd092730cfa4d4adb22f7"
+hash = "ad087d4b8a7ad8a16ccd4bd797601bd2e6c669aaf67b6073e33b897cef67aeb7"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -402,7 +402,7 @@ hash = "9a13eb8bf41800254e9962d5c37862ecbc1bfaa4dda29cc872793379a844c716"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "44aa2d6bbb3a2e93413d34071fec0c507eb02946f12e80c99c6a1aa483687431"
+hash = "07f5c7abfcfc3edf356732dc8cf018824316211fd6825f55c411fec9b6b089ea"
 
 [[files]]
 file = "config/graveyard/graveyard.json5"
@@ -582,7 +582,7 @@ hash = "171893d126b56686d1ee9c0a1e14a22d5f9ba34e65e880182d48a4911f927fc2"
 
 [[files]]
 file = "config/strata_tweaks-common.toml"
-hash = "099268d04363f75cbc0f54fd4b5a68662ed1ae38179335d946bd4b2973da2698"
+hash = "93256e9a503f6187a6ba78d0ea183cfe311b36983eb5ab78775bbc52a28607f0"
 
 [[files]]
 file = "config/streamsreflowing.properties"
@@ -3345,6 +3345,62 @@ file = "kubejs/data/hapi/tags/worldgen/biome/warm_trench.json"
 hash = "ec8e6a5a7a6371bf269df00c80e06df9db68efe77cad056ee41764334320dfe7"
 
 [[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/boxfish.json"
+hash = "aa46f5e2e9fab09fcbe588ac826d8b53ef31a96a9233cd994c05b7ad0d15d92b"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/clownfish.json"
+hash = "ce28709e2d248ab10f75539bd6396ba9fd904351b4ca9a5239c3057ef4a04c8e"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/damselfish.json"
+hash = "c1cd3babbd03526046bb8a58badcf01805b352aa45b3730ceccf72901c95c296"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/flashlight_fish.json"
+hash = "199f3f90bdc2c5dbb12eaaf6f0dff0e7d27fdf4f0255e2727ed407cc21c04d48"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/lionfish.json"
+hash = "de69534bd038df2d7184836e185cac9b8cbe3e30d714eab94c17d5e09c8cc1bc"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/moray_eel.json"
+hash = "9182e9ea41efde942773ef37ed30b86ec7b355c6c551ed2d50ad212db6d12c27"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/parrotfish.json"
+hash = "402c866fdd77cb320ac4844b31c864b21cf98839f3a8784bf93d38a5680e6a1a"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/rockfish.json"
+hash = "22a0e184cafc25de26a8b2e4d32d8fd17e81cb2e223029cba76dc68822cb91dd"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/sea_bass.json"
+hash = "d319c0267df3577f70c88c4c6265b6498033a2366d27beee572b0ad81ca6f115"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/seahorse.json"
+hash = "5a5e3b06e218199d13b7e15ef730063031ba0bdb0cdc4ce839cda081b66b9170"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/squirrelfish.json"
+hash = "537599cf9a0897deb2fc8cd880c0b1d5253b6a2bcd3f254291f0b3cfffed1eb0"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/stonefish.json"
+hash = "53f48220ce8563739afc8efe241fda60b2f36036802b7d450eac69f91f9ff10a"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/surgeonfish.json"
+hash = "692de48aa4328d00557d8fb3e536c0ea8859cf528e20dc7176926c9b0c703c56"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/fishing/fish/saltwater/trevally.json"
+hash = "2483fd64477151fbc52fb504e5de4f6f893f80336df3d6811fd88a6592bbf28a"
+
+[[files]]
 file = "kubejs/data/hybrid_aquatic/neoforge/biome_modifier/glass_sponge_patch_all_trenches.json"
 hash = "1167bb8bb7b4922ccd1c7546d626756c049c7ef5f251f08f934b329618e389a0"
 
@@ -3855,6 +3911,18 @@ hash = "e41e2afbdb39146548342380a65b0856729836e1b834631801d4d85e62042df2"
 [[files]]
 file = "kubejs/data/mes/worldgen/structure_set/starlight_voyager.json"
 hash = "8c7d4e02160a20b8a6f295107729c6b3a0e87f02c5812500d0b9def0b6ba3992"
+
+[[files]]
+file = "kubejs/data/minecraft/fishing/fish/saltwater/cod.json"
+hash = "ec74fe7fa758f3ec07a15910ccd3651b19eed484309a335665ef6315ee8b1f1f"
+
+[[files]]
+file = "kubejs/data/minecraft/fishing/fish/saltwater/pufferfish.json"
+hash = "7ae9f6977eec7aee18b441a4300f44657c9352f48519f7d2087bd4fb5b89c718"
+
+[[files]]
+file = "kubejs/data/minecraft/fishing/fish/saltwater/tropical_fish.json"
+hash = "d6c82558aaeed3539ef30d3da33995b58d123f181125b3eafc1e154fda91350a"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/block/enderman_holdable.json"
@@ -8225,6 +8293,26 @@ file = "kubejs/data/theurgy/recipe/reformation/alchemical_sulfur_netherite_from_
 hash = "6f8c4e50b563838b4c790b1603db360b099a90c1f2281d066b975179a4501338"
 
 [[files]]
+file = "kubejs/data/tide/fishing/fish/saltwater/angelfish.json"
+hash = "af8bab62c24ea45241c71bccb8aa0b6efa58dd24d5ba17e0b73b6cbbcb45f4e7"
+
+[[files]]
+file = "kubejs/data/tide/fishing/fish/saltwater/manta_ray.json"
+hash = "2aa5d62190eaa87ebfe425adb2c6cbb0ac51d0866f69e8aa441e978b2618f9fc"
+
+[[files]]
+file = "kubejs/data/tide/fishing/fish/saltwater/ocean_perch.json"
+hash = "5de8b5b62c389bce71f1ff619bdb621632a5fa3fa43c830b140f122bc2757f2b"
+
+[[files]]
+file = "kubejs/data/tide/fishing/fish/saltwater/red_snapper.json"
+hash = "293f80d9c96ca41b591a115b5b7f11d41832df2a6bca17fbecba0f027c218584"
+
+[[files]]
+file = "kubejs/data/tide/tags/worldgen/biome/is_saltwater.json"
+hash = "bb703857788d47704ca23cdb41b3fd727b86c5fe2e4b83a4ab2833df30595310"
+
+[[files]]
 file = "kubejs/data/upgrade_aquatic/tags/worldgen/biome/has_spawn/thrasher.json"
 hash = "f6240583ab86febfa3d2571ac5586f3ab7d126217d0de2678f992c16dcba7779"
 
@@ -8270,11 +8358,11 @@ hash = "307da1f77f6d4f7aaf3ffccf3548fe57b09a65cd1f61fba6947667d0c4915bab"
 
 [[files]]
 file = "kubejs/server_scripts/abyssal_life.js"
-hash = "3dc9fea4ade8d4c4735d49907996e1353da256690eb13e23747421311020567d"
+hash = "706dd8f06d9bba367f912164785c925eeefa04ae52d81d7b5b40294283c072dc"
 
 [[files]]
 file = "kubejs/server_scripts/abyssal_rules.js"
-hash = "83c880323989c624d25e8f593019f3c6459cfec31944cd2d895f84af2415e60e"
+hash = "6b354bc59660b99dccdce2e8f527fd02f6331e568554d630cf4fd1e3e1f4f80d"
 
 [[files]]
 file = "kubejs/server_scripts/hollow_beacon.js"
@@ -8322,7 +8410,7 @@ hash = "5546971d447ba25672a757e5155196594b577f4974d68e81c16ff5e5e27074a3"
 
 [[files]]
 file = "kubejs/server_scripts/strata_boss_bags.js"
-hash = "b3049cfe1d736a55b32c4818caac3dddccc87053a7430e26102ab145edc4db4a"
+hash = "094308cf971ec2212a9107d8b20ac9901742567690963cff8a9dfad043456188"
 
 [[files]]
 file = "kubejs/server_scripts/strata_coffin.js"
@@ -10422,8 +10510,8 @@ hash = "ab2c89f6522d1d30ccec20d200e9a19418979edd8b19efa24b31f0464959e47b"
 metafile = true
 
 [[files]]
-file = "mods/strata-tweaks-1.3.2.jar"
-hash = "6e611263b56028156639aee3f787136d5a087d1368bbc48b95c3ec81ad13f44c"
+file = "mods/strata-tweaks-1.3.3.jar"
+hash = "571e1f6ac4c85a6b5c04d7aefa9d29e917baca87c8804295942a42004ede374c"
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"

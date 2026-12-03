@@ -83,6 +83,7 @@ layout, open **Options > Controls > Key Binds** and press **Reset All** (or rese
 | Shift+K | Quark rotation lock |
 | Z (hold) + 1-3 | Quark hotbar swapper |
 | V (hold), Omnistrata in hand | The Omnistrata: tool wheel (let go over a tool; tap for the last tool; scroll to step) |
+| ; | Diving boots: weighted / free (swim instead of walking the sea floor) |
 | Ctrl+I (hold) | Effortless Building radial menu |
 | Ctrl+Z / Ctrl+Y | Effortless Building undo / redo |
 | Numpad - | Effortless Building modifier settings |

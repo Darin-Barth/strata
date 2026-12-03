@@ -76,6 +76,58 @@ ItemEvents.rightClicked('strata:leviathan_lure', event => {
   event.cancel()
 })
 
+// The Ominous Hook calls Karkinos when it is used under water (any dimension). Hybrid Aquatic means it to be
+// fished with, but Tide replaces the fishing bobber and its Hybrid Aquatic support hands the catch back
+// unchanged (Tide 2.1.1, read Dec 2), so in this pack nothing ever answered the hook; and in the Abyssal Plain
+// a bobber cast under water floats up to the ceiling and the line snaps. As in Hybrid Aquatic the hook is not
+// used up: a minute between calls, and one Karkinos near the player at a time.
+ItemEvents.rightClicked('hybrid_aquatic:ominous_hook', event => {
+  const player = event.player
+  if (!player.isInWater()) {
+    player.displayClientMessage(Text.aqua('Nothing answers. The hook wants the sea: use it under water.').italic(), true)
+    return
+  }
+  const hookNow = player.level.levelData.gameTime
+  const hookLast = player.persistentData.getLong('strata_ominous_hook')
+  if (hookLast > 0 && hookNow - hookLast >= 0 && hookNow - hookLast < 1200) {
+    player.displayClientMessage(Text.aqua('The hook is still. Give the sea a minute.').italic(), true)
+    return
+  }
+  const hookAround = player.level.getEntities(player, player.boundingBox.inflate(64))
+  for (let i = 0; i < hookAround.size(); i++) {
+    if (String(hookAround.get(i).type) === 'hybrid_aquatic:karkinos') {
+      player.displayClientMessage(Text.red('Karkinos is already here.'), true)
+      return
+    }
+  }
+  player.persistentData.putLong('strata_ominous_hook', hookNow)
+  const hookLevel = player.level
+  const hookDim = String(hookLevel.dimension)
+  const r = abyssalYaw(player) * Math.PI / 180
+  // It climbs out of the sea floor ahead of the diver: the first water with ground under it and room above,
+  // 10 blocks ahead, then nearer; failing that, right beside the diver.
+  let x = player.x, y = player.y, z = player.z
+  let hookFound = false
+  for (let dist = 10; dist >= 2 && !hookFound; dist -= 2) {
+    let bx = Math.floor(player.x - Math.sin(r) * dist), bz = Math.floor(player.z + Math.cos(r) * dist)
+    for (let dy = 6; dy >= -16 && !hookFound; dy--) {
+      let by = Math.floor(player.y) + dy
+      if (String(hookLevel.getBlock(bx, by, bz).id) !== 'minecraft:water' || String(hookLevel.getBlock(bx, by + 3, bz).id) !== 'minecraft:water') continue
+      if (!hookLevel.getBlock(bx, by - 1, bz).blockState.isSolid()) continue
+      x = bx + 0.5
+      y = by
+      z = bz + 0.5
+      hookFound = true
+    }
+  }
+  event.server.runCommandSilent(`execute in ${hookDim} positioned ${player.x} ${player.y} ${player.z} run tellraw @a[distance=..64] {"text":"The hook grows cold. Something heavy is moving on the sea floor...","color":"dark_aqua","italic":true}`)
+  event.server.runCommandSilent(`execute in ${hookDim} positioned ${player.x} ${player.y} ${player.z} run playsound minecraft:entity.elder_guardian.curse hostile @a[distance=..64] ~ ~ ~ 1 0.6`)
+  event.server.scheduleInTicks(80, () => {
+    event.server.runCommandSilent(`execute in ${hookDim} run summon hybrid_aquatic:karkinos ${x.toFixed(1)} ${y.toFixed(1)} ${z.toFixed(1)}`)
+  })
+  event.cancel()
+})
+
 // --- The Lifepod -----------------------------------------------------------------------------
 // With no surface, stepping through the portal would mean drowning, and most of the sea floor is
 // deeper than a diver in plain gear survives. So nobody arrives where the portal would put them:
@@ -437,5 +489,7 @@ EntityEvents.death(event => {
   if (abyssalBig[id]) count = abyssalBig[id][0] + Math.floor(Math.random() * (abyssalBig[id][1] - abyssalBig[id][0] + 1))
   else if (abyssalDeepNamespaces.indexOf(id.split(':')[0]) >= 0 && Math.random() < 0.04) count = 1
   if (count <= 0) return
-  event.server.runCommandSilent(`execute in ${abyssalDimensionId} run summon minecraft:item ${entity.x} ${entity.y + 0.5} ${entity.z} {Item:{id:"strata:abyssal_pearl",count:${count}}}`)
+  // Straight to the killer (what doesn't fit drops at their feet): a loose pearl sinks, and over the Trench the
+  // floor is hundreds of blocks down.
+  player.give(Item.of('strata:abyssal_pearl', count))
 })

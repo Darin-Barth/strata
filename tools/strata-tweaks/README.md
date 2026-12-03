@@ -61,6 +61,18 @@ both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_t
   Tested on a test server: the tag accepts the tank, a tank on the back drained about 1 air a second under water with
   the full copper suit, and was not seen by the suit with the leggings off. Not checked: the air bar on the client; the
   tank is not drawn on the player's back. Built with a JDK 25 compiler (`--release 21`), which works as well as 21.
+- **Diving boots: weighted or free (1.3.3, Dec 2).** `DivingBootsMixin` cancels Create's
+  `DivingBootsItem.affects` (and clears its "HeavyBoots" mark) for a wearer who switched the weight off, so they move
+  as if wearing no boots. Our tier boots are subclasses of that item, so one patch covers copper, netherite, Carapace
+  and Abyssal. `DivingBoots` holds the choice: on the server in the player's persisted data (`strata_boots_free`, kept
+  through death), sent to the client at login; `DivingBootsClient` registers the key (default `;`) and sends the
+  `strata_tweaks:boots_weight` payload, which the server answers with an action-bar line. `DivingSuit` does not look
+  at it: free boots still count for the suit tier. Tested on a test server and a Mac test client with all four boots
+  (toggled through the client class, not the physical key). Re-check after a Create update.
+- **Items sink in the Abyssal Plain (1.3.3, Dec 2).** `ItemEntitySinkMixin` replaces `ItemEntity.setUnderwaterMovement`
+  in `strata:abyssal_plain` (config `abyssalItemsSink`, read on both sides): items sink at up to 0.12 blocks a tick
+  instead of rising to the ceiling. Tested: a stack dropped at Y 495 came to rest on the floor; one dropped in an
+  Overworld tank still floated.
 - **A backtank on the back is drawn (1.3.2, Dec 1).** Create's `BacktankArmorLayer` only draws a tank found in the chest
   slot (`BacktankItem.getWornBy`). `BacktankLayerMixin` (client) falls back to the tank in a Curios slot
   (`DivingSuit.wornOnBack`), so it shows on the player's back over the chestplate, like a backpack does. Seen on a Mac

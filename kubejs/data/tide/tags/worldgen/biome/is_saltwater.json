@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "strata:abyssal_shelf",
+    "strata:bioluminescent_garden",
+    "strata:hydrothermal_field",
+    "strata:abyssal_plain",
+    "strata:the_trench"
+  ]
+}
