@@ -73,6 +73,11 @@ both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_t
   in `strata:abyssal_plain` (config `abyssalItemsSink`, read on both sides): items sink at up to 0.12 blocks a tick
   instead of rising to the ceiling. Tested: a stack dropped at Y 495 came to rest on the floor; one dropped in an
   Overworld tank still floated.
+- **Air timer with a tank in the Back slot (1.3.3, Dec 2).** A tank worn there was listed twice by
+  `BacktankUtil.getAllWithAir`: once by Create's own Curios supplier and once by Deep Seas' carried-tank supplier
+  (`DivingSuit.carriedBacktanks` includes the Back slot). The helmet sums the air of every entry, so the timer showed
+  30 minutes for a 15-minute tank and dropped two seconds a second; the real air was always right. `BacktankUtilMixin`
+  now keeps each stack once. Seen on a Mac test client: 14:52, then 14:25 after 27 seconds.
 - **Depth line clear of the money box (1.3.3, Dec 2).** Deep Seas draws its depth line ("262 m / 280 m", near a suit's
   limit) in the bottom right corner at the height of CobbleDollars' money box, and the two ran together.
   `DiverHudMixin` (client) raises the line 16 pixels so it sits above the box. Seen on a Mac test client. Re-check
