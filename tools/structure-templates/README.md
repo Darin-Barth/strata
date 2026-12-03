@@ -47,3 +47,7 @@ scans the jars and writes corrected copies of the affected templates only. Copy 
 server: Colosseum guardian 20 health -> 180, attack 3 -> 22, no more invalid-item errors). These four files are
 not in `manifest.json`; add them again after regenerating the datapack, and re-run the script after a Sunken
 Spires update. To spot new cases, look for "Ignoring unknown attribute" in the server log.
+
+## Builds
+- **Nov 14:** 11,500 templates, 216 MB.
+- **Dec 2 (for 1.8.0):** 10,450 templates, 187 MB; generation took about ten minutes on a local test server with an 18 GB heap, no errors. Integrated Villages, IDAS, part of CTOV and Integrated Stronghold now ship current-format pieces and dropped out; Monobank and The Obsessed came in. `check` still lists 36 When Dungeons Arise: Seven Seas pieces as old format without a copy: Integrated Seven Seas filters those files out of the game, so there is nothing to upgrade. It also lists the four Sunken Spires files as differing from the manifest, which is expected. `fix_attributes.py` needs `nbtlib`, so run it without `-I`; pointed at every jar it also reports Moog's pieces under `structure/1_21_2` and later folders, which 1.21.1 does not load: only the Sunken Spires files are added.
