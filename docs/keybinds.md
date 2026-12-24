@@ -57,6 +57,21 @@ layout, open **Options > Controls > Key Binds** and press **Reset All** (or rese
 | C | Ars Nouveau: open spell book (book in hand) |
 | X / Z | Ars Nouveau: next / previous spell slot (book in hand) |
 | Alt+C | Ars Nouveau: selection HUD |
+| H (hold) | Ars Zero: cast from a worn Psion's Circlet |
+| G | Spell's Atlas |
+| Ctrl+P | Arcane Framework hub (guides) |
+| Shift+L | Iron's Pockets: portable inscription table (kit carried) |
+| Shift+J | Speech-to-spell: Voice Grimoire (record your spells) |
+| Shift+U | Esoteric Spells: store / take out the Rising Inolia Ring |
+| Shift+I | EvilCraft: open a carried Exalted Crafter |
+
+**Voice (Simple Voice Chat, the microphone for Speech-to-spell)**
+| Key | Action |
+|---|---|
+| Caps Lock (hold) | Push to talk: hold it while saying a spell |
+| Right Alt (hold) | Whisper |
+| F4 | Mute microphone |
+| Shift+Y | Voice chat menu |
 
 **Vampirism, Werewolves, Bloodlines** (the mods' own keys, plus Alt)
 | Key | Action |
@@ -124,7 +139,7 @@ Twilight Forest Traveller's gear, Ice and Fire dragon riding, Vampirism crossbow
 
 ## Keys changed from the mods' defaults
 
-Each change keeps two actions from firing from one key in normal play. Simple Voice Chat was removed in 1.3 (the group talks on Discord); the keys moved off its V, G, N and H stay where they are.
+Each change keeps two actions from firing from one key in normal play. Simple Voice Chat was out from 1.3 and is back only as the microphone for Speech-to-spell; the keys moved off its V, G, N and H stay where they are.
 
 | Action | Mod default | Strata | Clashes with on the default |
 |---|---|---|---|
@@ -174,10 +189,20 @@ Each change keeps two actions from firing from one key in normal play. Simple Vo
 | Atmospherics menu | B | F6 | Backpack |
 | Almanac dungeon configs | K | F8 | Iris shader toggle |
 | KubeJS KubeDex | K | F10 | Iris shader toggle |
+| Ars Zero circlet | U | H | Xaero waypoint list |
+| Arcane Framework hub | P | Ctrl+P | Social Interactions |
+| Iron's Pockets inscription table | K | Shift+L | Iris shader toggle |
+| Speech-to-spell Voice Grimoire | G | Shift+J | Spell's Atlas |
+| Esoteric Spells ring | O | Shift+U | Iris shader pack screen |
+| EvilCraft Exalted Crafter | C | Shift+I | Iron's spell wheel |
+| Voice chat menu | V | Shift+Y | Omnistrata wheel, suit and wand keys |
+| Voice push-to-talk / whisper | none | Caps Lock / Right Alt | none (left unbound, the mod logs an error every tick) |
 
 **Unbound** (each duplicates another mod's key):
 - Easy Villagers "cycle trades" (C): Trade Cycling does the same thing on the same key in the villager screen, so
   trades would cycle twice per press.
+- EvilCraft "toggle farting" (P): Social Interactions. Voice chat's group, hide icons and disable keys (G, H, N): Spell's Atlas,
+  the Ars Zero circlet and Mekanism; all three are in the voice chat menu.
 - Bosses'Rise (Block Factory's Bosses) "dodge roll" (Z): Combat Roll (R) is the pack's dodge.
 
 **Kept on purpose**

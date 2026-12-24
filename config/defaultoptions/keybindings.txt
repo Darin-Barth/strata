@@ -91,3 +91,20 @@ key_key.kubejs.sleeping_bag:key.keyboard.s:ALT
 # The Omnistrata's tool wheel (Strata Tweaks)
 key_key.strata_tweaks.omnistrata:key.keyboard.v
 key_key.strata_tweaks.boots_weight:key.keyboard.semicolon
+# Player-requested mods (Dec 24). Spell's Atlas keeps its own G and Ars Zero's circlet takes H (hold to cast): both are free in
+# normal play now that voice chat's G and H are unbound (other G and H keys need their item held or worn)
+key_key.ars_zero.curio_cast:key.keyboard.h
+key_key.arcane_framework.open_hub:key.keyboard.p:CONTROL
+key_key.ironspockets.open_portable_inscription:key.keyboard.l:SHIFT
+key_key.esoteric_spell.toggle_hidden_ring:key.keyboard.u:SHIFT
+key_key.evilcraft.exaltedCrafting:key.keyboard.i:SHIFT
+key_key.evilcraft.fart:key.keyboard.unknown
+key_key.sts.grimoire:key.keyboard.j:SHIFT
+# Simple Voice Chat (microphone for Speech-to-spell): menu off V, the rest unbound. Push-to-talk and whisper must have a key:
+# unbound, the mod polls them every tick and the game logs "Invalid key -1" (kubejs/client_scripts/strata_voice_keys.js)
+key_key.voice_chat:key.keyboard.y:SHIFT
+key_key.voice_chat_group:key.keyboard.unknown
+key_key.hide_icons:key.keyboard.unknown
+key_key.disable_voice_chat:key.keyboard.unknown
+key_key.push_to_talk:key.keyboard.caps.lock
+key_key.whisper:key.keyboard.right.alt
