@@ -193,6 +193,10 @@ file = "config/everycomp-hazardous.toml"
 hash = "3fd9507eb22c1d7af533c82760b5b7e60d840d2928a01074e216e2a2356a27c6"
 
 [[files]]
+file = "config/evilcraft-common.toml"
+hash = "489840308766a841d288d829bb236f7b5fb727e465f87d7c1b45cb04e6b89b8b"
+
+[[files]]
 file = "config/excessive_utilities-server.toml"
 hash = "b7dbe3878cb459f09f57f190a828c63c18c6c458ecd959854c377bfe49f23940"
 
@@ -434,7 +438,7 @@ hash = "14ef1c5fbb54ffa00b29f4cd4ba23d7a5d1d2ff4dc8554c24a221ec6259b33d4"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "20bdd2dbd8efc7d8062378a8ee83082c2e49bce915512adc9110a90427f1db4e"
+hash = "648729978ae6f2a7fc9ca85922abb0b75cf28122fa1bb133c4937467510ce26c"
 
 [[files]]
 file = "config/integrateddynamics-common.toml"
@@ -600,6 +604,10 @@ preserve = true
 [[files]]
 file = "config/tide/tide_server.json"
 hash = "21637d8c2986c8e786ef18c1cf974f1406127cdf0860122174b2d12dccdee1bf"
+
+[[files]]
+file = "config/tombstone-common.toml"
+hash = "28ef14304d4f4c4ed55edebd430741bea71b9695f09ae770ad06bca71442c992"
 
 [[files]]
 file = "config/tombstone-server.toml"
@@ -10575,8 +10583,8 @@ hash = "ab2c89f6522d1d30ccec20d200e9a19418979edd8b19efa24b31f0464959e47b"
 metafile = true
 
 [[files]]
-file = "mods/strata-tweaks-1.3.3.jar"
-hash = "5fbbb88402b113736e70e3faf67cc7fc2cbbed6fcb0e65fdaeb029d8d351be23"
+file = "mods/strata-tweaks-1.3.4.jar"
+hash = "936bd9b0cc1686e34078bcb20cc3e22407d8eea1c49ec6f15d03674bab6658d2"
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"

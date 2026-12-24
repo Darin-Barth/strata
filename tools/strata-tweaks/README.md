@@ -4,6 +4,11 @@ Strata's own small NeoForge mod (`mods/strata-tweaks-<version>.jar`, shipped as 
 both the `.mrpack` and the CurseForge zip's overrides). Config: `config/strata_tweaks-common.toml`.
 
 ## What it does
+- **Iron's Spells: Crystal Chronicles' missing school (1.3.4).** Crystal Chronicles 0.0.9 gives its Prismatic Portal spell the
+  school `crystal_chronicles:prismatic` but never registers it, so Iron's Spells 3.16.4 marks its spell config as failed and the
+  server tells every joining player "Errors present in world spell config!". `IronsSchoolFallbackMixin` answers
+  `SchoolRegistry.getSchool` with Evocation for that one ID (the school Iron's falls back to anyway). Only applied when both
+  mods are loaded; drop it once Crystal Chronicles registers the school. Re-check after an update of either mod.
 - **Whispering Spirits' look check is cheap (1.1.0).** `WhisperingSpiritsMixin` cancels the mod's per-player tick handler
   outside `strata:hollow` and on nine ticks out of ten, and shortens its ray-trace from 100 to 32 blocks. Test server,
   one player: 1.5% of the server thread at every 5th tick and 100 blocks, 0.13% now.

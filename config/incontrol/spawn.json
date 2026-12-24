@@ -1,5 +1,14 @@
 [
   {
+    "dimension": [
+      "pokeworld:pokeworld",
+      "strata:abyssal_plain"
+    ],
+    "mob": "evilcraft:vengeance_spirit",
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
     "dimension": "strata:abyssal_plain",
     "mob": "naturalist:anglerfish",
     "mincount": {

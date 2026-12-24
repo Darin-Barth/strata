@@ -52,6 +52,7 @@ every tech line startable at home.
 | Zinc, thorium, magnetite (Create, Create New Age) | Overworld | Unchanged | none |
 | Bauxite, tin, sal ammoniac, inferium, prosperity, sapphire | Overworld | Unchanged | none |
 | Iesnium, benitoite, soulium, anglesite, enderitium | Nether / End | Unchanged | none |
+| Dark ore (EvilCraft, added Dec 23) | Overworld, with a deeper variant; new land only | Unchanged (its own gem, no duplicate). EvilCraft also adds extra silverfish stone in the Overworld and infested stone in soul sand valleys | none |
 | Oritech resource nodes | Surface boulders with ore, 1 in 350–500 chunks | Unchanged (so rare they only add a trace of Oritech's nickel, uranium and platinum) | none |
 
 ## Other mining dimensions
