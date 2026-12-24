@@ -226,7 +226,7 @@ hash = "1a9c89005759238032eb29c3fadd4fa307a68a471e450f12d16b39766806d788"
 
 [[files]]
 file = "config/fancymenu/customization/strata_title_screen.txt"
-hash = "747fe36a92b9c53a0e8f702fe39fadbb3b16c71477b4c9199c161d7ff7144bc6"
+hash = "312cddc9522083646688706abe2a13da27986f44229b4e0b5b951bec8f0dc04c"
 
 [[files]]
 file = "config/fancymenu/customization/strata_world_loading.txt"
