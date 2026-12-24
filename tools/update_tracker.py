@@ -172,7 +172,7 @@ R = {
     "Mouse Tweaks": (C, "MR mouse-tweaks 2.26.1"),
     "Xaero's Minimap + World Map": (C, "MR xaeros-minimap 26.6.0 + xaeros-world-map 1.47.0"),
     "FTB Chunks + FTB Teams": (C, "CF ftb-chunks-forge 2101.1.22 + ftb-teams-forge 2101.1.11"),
-    "Simple Voice Chat": (C, "MR simple-voice-chat 2.6.25"),
+    "Simple Voice Chat": (C, "MR simple-voice-chat 2.6.28"),
     "Discord bridge mod": (V, "Not chosen. Discord Integration (dcintegration) has no 1.21.1 NeoForge build; pick needed"),
     "Simple Backups (or Docker backups)": (C, "MR simple-backups 4.0.30 added"),
     "Iris": (C, "MR iris 1.8.14-beta.1"),
@@ -253,13 +253,14 @@ NOTES = {
     "Integrated Cobblemon": "18 gyms + Pokecenters; Overworld ones moved to the Pokémon world (fire gym stays in the Nether, psychic/dragon in the End)",
     "Cobblemon": "Lives in its own dimension (pokeworld:pokeworld); wild spawns, worldgen and starter only there; riding allowed everywhere",
     "Radical Cobblemon Trainers": "Wandering trainers only in the Pokémon world (dimensionWhitelist); gym trainers unaffected",
+    "Simple Voice Chat": "Back Dec 23 (Darin) only as the microphone source for Iron's Spells Speech-to-spell. Cut Oct 31: the group talks on Discord; it held V/G/N/H and needed a stutter fix for unbound keys. Needs UDP port 24454 open on the server for voice.",
 }
 
 # Status column (F) changes. Rows not listed keep their status.
 STATUS = {
     "Botania": "Cut", "Ars Botania": "Cut", "Blue Skies": "Cut", "Dimension Gated Difficulty": "Cut",
     "Continuity": "Cut", "Majrusz's Progressive Difficulty Continued": "Cut",
-    "Spice of Life: Onion": "Keep", "Neo Vitae": "Keep", "The Aether": "Keep",
+    "Spice of Life: Onion": "Keep", "Simple Voice Chat": "Keep", "Neo Vitae": "Keep", "The Aether": "Keep",
     "Alex's Mobs Continued": "Keep", "Undergarden": "Cut", "Accessories + Accessories Compatibility Layer": "Cut", "Create: Better Motors": "Cut", "Unusual End": "Cut", "Cobblemon Kanto (map)": "Cut", "Modern Industrialization": "Cut", "Meccha Crafteleon": "Cut", "Just Enough Resources": "Cut", "Just Enough Items (JEI)": "Cut", "Draconic Evolution": "Keep", "Bosses of Mass Destruction (Forge port)": "Keep", "Plushie Mod": "Keep",
 }
 
@@ -423,6 +424,21 @@ NEW_ROWS = [
     # Strata branding (Oct 25): title screen, loading screens
     ('FancyMenu', 'Visuals', 'Visuals', 'Konkrete, Melody', 'Client', 'Keep', C, 'Config', 'Strata title screen and world-loading screens; layouts + art in config/fancymenu (art built by tools/make_menu_art.py). Modpack mode on', 'MR fancymenu fancymenu_neoforge_3.9.14_MC_1.21.1.jar + konkrete 1.9.9 + melody 1.0.10'),
     ('Drippy Loading Screen', 'Visuals', 'Visuals', 'FancyMenu', 'Client', 'Keep', C, 'Config', 'Strata loading screen (resource loading) via a FancyMenu layout; early NeoForge window via its Early Loading Module (config/drippyloadingscreen/options.txt)', 'MR drippy-loading-screen 3.1.5 + drippy-early-loading-module 3.1.5'),
+    ('More Curios Slots', 'Accessories', 'Core', 'Curios', 'Both', 'Keep', C, None, 'Craftable extra Curios slots. Requested by a player; approved Dec 23 (Darin)', 'MR more-curios-slots more_curios_slots-1.5-1211-neoforge.jar'),
+    ('Reliquified Ars Nouveau', 'Accessories', 'Magic', 'Relics, Ars Nouveau', 'Both', 'Keep', C, 'Beta', 'Relics-style Ars accessories. Requested by a player; approved Dec 23 (Darin). Relics extended configs: re-check after an update', 'MR reliquified-ars-nouveau reliquified_ars_nouveau-1.21.1-0.8.2.jar'),
+    ('Ars Zero', 'Magic: Ars add-on', 'Magic', 'Ars Nouveau, Ars Elemental, TerraBlender', 'Both', 'Keep', C, 'Worldgen', 'Three-phase spell staffs, turrets and voxels. Adds a Blight Forest biome (TerraBlender region) and a Necropolis structure to new land. Requested by a player; approved Dec 23 (Darin)', 'CF ars-zero ars_zero-1.21.1-2.1.0.jar'),
+    ("Spell's Atlas", "Magic: Iron's add-on", 'Magic', "Iron's Spells, Arcane Framework", 'Both', 'Keep', C, 'Watch', "Spell codex, perks, challenges, duels. Also scales hostile mobs with magic progress and opens anomaly rifts: not profiled in play yet. Requested by a player; approved Dec 23 (Darin)", 'CF spells-atlas spell_atlas-2.1.0.jar'),
+    ('Arcane Framework', 'Library', 'Core', None, 'Both', 'Keep', C, None, "Library for Spell's Atlas", 'CF arcane-framework-library-for-the-almanac-mods arcane_framework-0.0.9-universal.jar'),
+    ("Iron's Pockets", "Magic: Iron's add-on", 'Magic', "Iron's Spells, Curios", 'Both', 'Keep', C, None, 'Spellbook panel in the inventory and a portable Inscription Kit. Requested by a player; approved Dec 23 (Darin)', 'CF irons-pockets-quick-scribe-loadouts-irons-spells-n ironspockets-0.0.3.jar'),
+    ("Iron's Spells Speech-to-spell", "Magic: Iron's add-on", 'Magic', "Iron's Spells, Simple Voice Chat", 'Both', 'Keep', C, None, 'Cast spells by voice; the microphone comes through Simple Voice Chat. Requested by a player; approved Dec 23 (Darin)', 'CF irons-spells-speech-to-spell sts-neoforge-1.21.1-0.4.0.jar'),
+    ('Esoteric Spells', "Magic: Iron's add-on", 'Magic', "Iron's Spells, Curios, GeckoLib", 'Both', 'Keep', C, 'Dimensions', 'Esoteric school; adds the Origin Realm and a trial dimension. One recipe (Esoteric Echo) needs a mod we lack. Requested by a player; approved Dec 23 (Darin)', 'CF es-esoteric-spells-irons-spells-addon esoteric_spell-1.3.55.jar'),
+    ('Field Emitters', 'Tech', 'Tech', None, 'Both', 'Keep', C, None, 'Force fields, gates and bridges with pass rules. Requested by a player; approved Dec 23 (Darin)', 'MR field-emitters field-emitters-neoforge-1.21.1-1.6.11.jar'),
+    ('EvilCraft', 'Magic', 'Magic', 'Cyclops Core', 'Both', 'Keep', C, 'Worldgen', 'Blood magic and dark machines. Adds dark ore, extra silverfish stone, evil dungeons and Dark Temples to new Overworld land. Requested by a player; approved Dec 23 (Darin)', 'CF evilcraft evilcraft-1.21.1-neoforge-1.2.103.jar (the Modrinth jar is a different file with no CurseForge match)'),
+    ('Sophisticated Tab', 'QoL', 'Core', 'Sophisticated Backpacks, Legendary Tabs', 'Client', 'Keep', C, None, 'Backpack tab on the inventory screen. Requested by a player; approved Dec 23 (Darin)', 'CF sophisticated-tab sophisticatedtab-1.21.1-0.8.4.jar'),
+    ('Legendary Tabs', 'Library', 'Core', None, 'Client', 'Keep', C, None, 'Inventory tabs, needed by Sophisticated Tab', 'CF legendary-tabs legendarytabs-1.21.1-2.2.jar'),
+    ('Create: Brass Man', 'Create add-on', 'Tech', 'Create', 'Both', 'Cut', C, None, 'Requested by a player and approved Dec 23, but its author blocks third-party downloads on CurseForge (not on Modrinth), so it cannot be packed', None),
+    ("Iron's Spells 'n Spellbooks: Chronomancy", "Magic: Iron's add-on", 'Magic', "Iron's Spells", 'Both', 'Maybe', C, None, 'Requested by a player. Needs NeoForge 21.1.268+ (pack is on 21.1.264) and is very invasive (92 mixins, 5 dimensions): revisit with a NeoForge update', None),
+    ('Inventorio', 'QoL', 'Core', None, 'Both', 'Cut', C, None, 'Requested by a player; not tested. Replaces the player inventory and offhand: too likely to clash with Better Combat, the Omnistrata, Curios and graves (Dec 21)', None),
 ]
 
 

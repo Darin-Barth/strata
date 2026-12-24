@@ -1,0 +1,13 @@
+name = "Iron's Spells Speech-to-spell"
+filename = "sts-neoforge-1.21.1-0.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5b8d94f7d541235126b93be918a1aa52ce7b95e6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9393446
+project-id = 1777782

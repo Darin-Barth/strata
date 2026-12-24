@@ -1,0 +1,16 @@
+name = "More Curios Slots"
+filename = "more_curios_slots-1.5-1211-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v4mOUzHT/versions/Ho3SSuvg/more_curios_slots-1.5-1211-neoforge.jar"
+hash-format = "sha512"
+hash = "9fdd7d43b91dbe43f74c1242b723ed4a93baee8b5f7189aecc8973539942c7edc02112cd0d19ed76769029a86e5c082a1f9e48bad374b2c57d0655744ca1db79"
+
+[update]
+[update.modrinth]
+mod-id = "v4mOUzHT"
+version = "Ho3SSuvg"
+[update.curseforge]
+file-id = 9633298
+project-id = 1344694

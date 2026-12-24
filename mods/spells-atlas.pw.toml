@@ -1,0 +1,13 @@
+name = "Spell's Atlas - Iron's Spells 'n Spellbooks"
+filename = "spell_atlas-2.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c8102bc4deab32df0bdd4d72596d025f3eec9f05"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10378433
+project-id = 1710649

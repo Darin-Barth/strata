@@ -1,0 +1,13 @@
+name = "Sophisticated Tab"
+filename = "sophisticatedtab-1.21.1-0.8.4.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "7bed97699b5f9e53de82c384f4bb7f52c5f107e3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10537960
+project-id = 1540042

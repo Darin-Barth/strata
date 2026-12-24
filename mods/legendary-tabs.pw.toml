@@ -1,0 +1,13 @@
+name = "Legendary Tabs"
+filename = "legendarytabs-1.21.1-2.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "1f614c26d9443c48cabefd31208ce43e139aa562"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10506497
+project-id = 1172469

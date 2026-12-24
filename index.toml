@@ -8730,6 +8730,11 @@ hash = "0da36044cd97ff1a8c0a6da56f44ff505592724a5fdec786519681716028fc6c"
 metafile = true
 
 [[files]]
+file = "mods/arcane-framework-library-for-the-almanac-mods.pw.toml"
+hash = "5f61ab2ac81d82c6adbe7c0124302a7019f5b15b1ce0f95efb99bfe985459f98"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "f60331137e9c34fefe1ae8908988ba9512b1da2cc518dc1bc757f3ee32af0d2f"
 metafile = true
@@ -8787,6 +8792,11 @@ metafile = true
 [[files]]
 file = "mods/ars-trinkets.pw.toml"
 hash = "f751a18e4acb2373e26593b141209e89c425eccd6f0b9e8d2a38ff46f097cb50"
+metafile = true
+
+[[files]]
+file = "mods/ars-zero.pw.toml"
+hash = "2f96256deab7c2b900fd1d72333b2ddeb7e1e7fa24ba9f9136b340650822d932"
 metafile = true
 
 [[files]]
@@ -9440,6 +9450,11 @@ hash = "bb3972a97a3915f202ce571fc7b943b2055119a0d70404424505e4dbc811958c"
 metafile = true
 
 [[files]]
+file = "mods/es-esoteric-spells-irons-spells-addon.pw.toml"
+hash = "761dddda631c1858c70867900f4a19a245e5118e340658f6140ad4ff9a63cd77"
+metafile = true
+
+[[files]]
 file = "mods/eternal-nether.pw.toml"
 hash = "808c901261fdd7e80d9c9553a4478702341672d5a061871818d42f897ab28537"
 metafile = true
@@ -9447,6 +9462,11 @@ metafile = true
 [[files]]
 file = "mods/every-compat.pw.toml"
 hash = "d47a700d59c2cd7f20a0ddd394d21e16cf80bc3ef28fbc367c8638672871a842"
+metafile = true
+
+[[files]]
+file = "mods/evilcraft.pw.toml"
+hash = "f84c89d768e4c27d9e267bb49f067f9c3d9841167f6a83bd4f247791c9a06654"
 metafile = true
 
 [[files]]
@@ -9527,6 +9547,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "826c496dbb579f4a41eeac6abf5735afd5d235ed7abe69652bc4ce65149394d0"
+metafile = true
+
+[[files]]
+file = "mods/field-emitters.pw.toml"
+hash = "71502425576086c5473430cf2e10d626c7d6fa7adf58c1d5dfbe43a157ec507a"
 metafile = true
 
 [[files]]
@@ -9810,6 +9835,11 @@ hash = "bcba4583cd7e54e1d39965757c87817d3c5b0fdebf4c4269f652dead6541f92b"
 metafile = true
 
 [[files]]
+file = "mods/irons-pockets-quick-scribe-loadouts-irons-spells-n.pw.toml"
+hash = "c34ce1432abc3a25bca7aa95cdc5bab2469ca4162cb440c9344b145c9c9c74df"
+metafile = true
+
+[[files]]
 file = "mods/irons-spells-n-spellbooks-dynamic-skill-trees.pw.toml"
 hash = "1ff352bace6eddc5828efa7c430b39916a9f192ecc2436bdec184416386b32da"
 metafile = true
@@ -9817,6 +9847,11 @@ metafile = true
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "294bab8dcc09d5d5911d1b580b7851556fd8bb15482e726521d7da8f92fa9285"
+metafile = true
+
+[[files]]
+file = "mods/irons-spells-speech-to-spell.pw.toml"
+hash = "35afbd4f54baa410b69cbdf4a5a44fc0cb89860e860299a251e5923d8ab534f2"
 metafile = true
 
 [[files]]
@@ -9897,6 +9932,11 @@ metafile = true
 [[files]]
 file = "mods/legendary-monsters.pw.toml"
 hash = "cb2d0fab3c285a627282a4526fed456b592334b6dd1b0b2b464bc6642d90a1dd"
+metafile = true
+
+[[files]]
+file = "mods/legendary-tabs.pw.toml"
+hash = "30baf8f2474db946b852efe953ee197e0b8e0b39f2fb1e676f9b7d8d096971bb"
 metafile = true
 
 [[files]]
@@ -10077,6 +10117,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "44f81cbb84535f69f9596459927d08593711d555abe7530e4da2119722b10744"
+metafile = true
+
+[[files]]
+file = "mods/more-curios-slots.pw.toml"
+hash = "d1c83589e64ce9e48636d62b8dd0969c2e9aad3abc281524ddbd56556e86af48"
 metafile = true
 
 [[files]]
@@ -10340,6 +10385,11 @@ hash = "bc090bb0db1746a8c4bc23d6974bda141191d86ec4994e30da899b2a6916046d"
 metafile = true
 
 [[files]]
+file = "mods/reliquified-ars-nouveau.pw.toml"
+hash = "754228cf8b0b3e3c206d17049a4fbd727c09292435d3afa8d6edee85812f58e6"
+metafile = true
+
+[[files]]
 file = "mods/reliquified-artifacts.pw.toml"
 hash = "6d99f6530f435bd5ba293d63c5968068fc69b32fe0120325cd6c15c233d83c12"
 metafile = true
@@ -10430,6 +10480,11 @@ hash = "d53a0103e7901560e2a081d0cc110de537033ba2df5f59c95eaaf3a5bd4ad090"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "42c8f92ea061e8469ae96802ebc2a7d9170aefc989c24b68f9f862a67d3ba0de"
+metafile = true
+
+[[files]]
 file = "mods/simply-swords.pw.toml"
 hash = "2abc0c1ab57e0f81c8ba9bae811d5e23ea94d92f021eeada286abfa6158cfa70"
 metafile = true
@@ -10490,6 +10545,11 @@ hash = "d2205244961dbdfb77fbf16fd8ad9bf91ffb1808ac7d1f57b4a820c87619de77"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-tab.pw.toml"
+hash = "b3def93a9f8fab6233cb8ba9b99809a6c2b37b54f1afdc21f2f58b95bcd6a8f8"
+metafile = true
+
+[[files]]
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "9b991a5c7483d22b9b1f70ae71d159f1d1408e6a930a8232b5ef068818b5b80d"
 metafile = true
@@ -10497,6 +10557,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "fd08ab67b51e7d055be05cabce363d4db1be89656fa4e27812da70f08068fedf"
+metafile = true
+
+[[files]]
+file = "mods/spells-atlas.pw.toml"
+hash = "4a77e41c4858931b57e2ee5d3c42fe9cf4d7cfcb8adb6230ae632201706a329b"
 metafile = true
 
 [[files]]

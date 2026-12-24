@@ -1,0 +1,13 @@
+name = "Iron’s Pockets: Quick Scribe & Loadouts - Iron's Spells 'n Spellbooks"
+filename = "ironspockets-0.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "75ac946becd9eb094bf30adb489d346cb8cd6208"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9745563
+project-id = 1813176
